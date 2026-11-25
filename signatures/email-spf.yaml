@@ -3880,3 +3880,493 @@ signatures:
       contains: "sureserver.com"
     confidence: medium
     notes: "Sureserver (Dreamscape Networks) shared hosting mail; authorised via smtp-spf / spf-gates hosts under sureserver.com. Observed on 1 organisation."
+
+  - id: spf-sge
+    vendor: "sge.net"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sge.net"
+    confidence: medium
+    notes: "SPF include advertised by Australian federal government domains (include:sge.net, health-mail.sge.net); appears to be a shared government email gateway. Operator not independently confirmed. Observed on 3 organisations."
+
+  - id: spf-firstwave-cloudsecurity
+    vendor: "Firstwave"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "firstcloudsecurity.net"
+    confidence: medium
+    notes: "FirstWave cloud email security gateway; outbound mail authorised via spf.firstcloudsecurity.net (zone served by firstwave.com.au nameservers). Observed on 1 organisation."
+
+  - id: spf-hr3
+    vendor: "HR3"
+    category: "Human Resources"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "hr3cloud.com.au"
+    confidence: medium
+    notes: "HR3 (ReadyTech) cloud payroll / HR; transactional mail authorised via spf.hr3cloud.com.au. Observed on 1 organisation."
+
+  - id: spf-memberconnex
+    vendor: "MemberConnex"
+    category: "Membership"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "memberconnex.com"
+    confidence: medium
+    notes: "MemberConnex (Cyberglue) membership management; member communications authorised via spf.memberconnex.com. Observed on 1 organisation."
+
+  - id: spf-improvmx
+    vendor: "ImprovMX"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "improvmx.com"
+    confidence: medium
+    notes: "ImprovMX email forwarding / aliasing; authorised via spf.improvmx.com. Observed on 1 organisation."
+
+  - id: spf-connectwise
+    vendor: "ConnectWise"
+    category: "IT Service Management"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "myconnectwise.net"
+    confidence: medium
+    notes: "ConnectWise PSA / RMM platform mail; authorised via spf.myconnectwise.net. Observed on 1 organisation."
+
+  - id: spf-zix
+    vendor: "Zix"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "zixworks.com"
+    confidence: medium
+    notes: "Zix (OpenText) email encryption / secure messaging; outbound authorised via per-customer spf.res<id>.zixworks.com includes. Observed on 1 organisation."
+
+  - id: spf-basware
+    vendor: "Basware"
+    category: "Finance & Procurement"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "basware-saas.com"
+    confidence: medium
+    notes: "Basware accounts-payable / e-invoicing SaaS; outbound mail authorised via stdsaasmail.basware-saas.com. Observed on 1 organisation."
+
+  - id: spf-gofax
+    vendor: "GoFax"
+    category: "Communications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "gofax.com.au"
+    confidence: medium
+    notes: "GoFax Australian online fax / SMS; email-to-fax authorised via spfva.gofax.com.au. Observed on 1 organisation."
+
+  - id: spf-cin7-core
+    vendor: "Cin7 Core (DEAR Systems)"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "dearsystems.com"
+    confidence: medium
+    notes: "Cin7 Core (formerly DEAR Systems) inventory / order management; transactional mail authorised via post.dearsystems.com. Observed on 1 organisation."
+
+  - id: spf-sigsync
+    vendor: "Sigsync"
+    category: "Email Signatures"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sigsync.com"
+    confidence: medium
+    notes: "Sigsync Office 365 / Exchange email signature service; server-side signature mail authorised via azure<n>.sigsync.com. Observed on 1 organisation."
+
+  - id: spf-impart-media
+    vendor: "Impart Media"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "impartmedia.com"
+    confidence: medium
+    notes: "Impart Media (Australian tourism digital agency) managed sending on behalf of clients; authorised via mail.impartmedia.com. Observed on 1 organisation."
+
+  - id: spf-sharepoint-online
+    vendor: "SharePoint"
+    category: "Collaboration"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sharepointonline.com"
+    confidence: medium
+    notes: "SharePoint Online outbound notifications; authorised via sharepointonline.com / _spf-[a-d].sharepointonline.com includes. Observed on 1 organisation."
+
+  - id: spf-klaviyo
+    vendor: "Klaviyo"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "klaviyodns.com"
+    confidence: medium
+    notes: "Klaviyo marketing email sending; authorised via spf.klaviyodns.com. Observed on 1 organisation."
+
+  - id: spf-namecheap-web-hosting
+    vendor: "Namecheap"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "web-hosting.com"
+    confidence: medium
+    notes: "Namecheap shared / cPanel hosting mail; authorised via spf.web-hosting.com (which fans out to spf1-5.web-hosting.com). Observed on 1 organisation."
+
+  - id: spf-zuver
+    vendor: "Zuver"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "zuver.hosting"
+    confidence: medium
+    notes: "Zuver (VentraIP) Australian web hosting mail; authorised via spf.zuver.hosting (matches the Zuver hosting brand). Observed on 1 organisation."
+
+  - id: spf-mailbaby
+    vendor: "MailBaby"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "mailbaby.net"
+    confidence: medium
+    notes: "MailBaby outbound SMTP smart host; authorised via relay.mailbaby.net / spf*.flat.mailbaby.net. Observed on 1 organisation."
+
+  - id: spf-msgapp
+    vendor: "MsgApp"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "msgapp.com"
+    confidence: medium
+    notes: "MsgApp messaging / email-sending SaaS; authorised via auth.msgapp.com / spf*.uk.msgapp.com. Observed on 1 organisation."
+
+  - id: spf-spf-report
+    vendor: "spf-report.com"
+    category: "DMARC & Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "spf-report.com"
+    confidence: medium
+    notes: "Hosted-SPF / SPF-flattening service; sender records redirect to or include per-customer hosts under hosted.spf-report.com / flat.spf-report.com. Operator not independently confirmed. Observed on 2 organisations."
+
+  - id: spf-smtp-com-spf
+    vendor: "SMTP.com"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "spf.smtp.com"
+    confidence: medium
+    notes: "SMTP.com relay; authorised via customer-named <label>spf.smtp.com includes (distinct from the _spf.smtp.com host). Observed on 2 organisations."
+
+  - id: spf-123formbuilder
+    vendor: "123FormBuilder"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "123formbuilder.com"
+    confidence: medium
+    notes: "123FormBuilder form notifications / mail; authorised via _spf.123formbuilder.com. Observed on 1 organisation."
+
+  - id: spf-nhsmail
+    vendor: "NHSmail"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "nhs.net"
+    confidence: medium
+    notes: "NHSmail (NHS England shared secure email); outbound authorised via _spf.nhs.net. Observed on 2 organisations."
+
+  - id: spf-ionos
+    vendor: "IONOS"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "ionos.com"
+    confidence: medium
+    notes: "IONOS (formerly 1&1) hosting / email; outbound authorised via _spf-eu.ionos.com. Observed on 1 organisation."
+
+  - id: spf-firmstep
+    vendor: "Firmstep (Granicus)"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "firmstep.com"
+    confidence: medium
+    notes: "Firmstep (now Granicus) UK local-government citizen-services platform; form / case mail authorised via _spf.firmstep.com. Observed on 1 organisation."
+
+  - id: spf-nexudus
+    vendor: "Nexudus"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "nexudus.com"
+    confidence: medium
+    notes: "Nexudus coworking / flexible-workspace management; member mail authorised via _spf.nexudus.com. Observed on 1 organisation."
+
+  - id: spf-raisingit
+    vendor: "Raising IT"
+    category: "Fundraising"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "raisingit.com"
+    confidence: medium
+    notes: "Raising IT (Enthuse) charity websites / fundraising; outbound authorised via _spf.raisingit.com. Observed on 1 organisation."
+
+  - id: spf-spotler
+    vendor: "Spotler"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "spotlergroup.com"
+    confidence: medium
+    notes: "Spotler (marketing automation group) sending; outbound authorised via _spf.spotlergroup.com. Observed on 1 organisation."
+
+  - id: spf-spamtitan
+    vendor: "SpamTitan"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "spamtitan.com"
+    confidence: medium
+    notes: "SpamTitan (TitanHQ) email security gateway; outbound authorised via _spf_cd.spamtitan.com. Observed on 1 organisation."
+
+  - id: spf-ciphr
+    vendor: "Ciphr"
+    category: "Human Resources"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "ciphr247.com"
+    confidence: medium
+    notes: "Ciphr UK HR / HCM software; transactional mail authorised via ciphr247.com. Observed on 1 organisation."
+
+  - id: spf-jiscmail
+    vendor: "JISCMail (Jisc)"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "jiscmail.ac.uk"
+    confidence: medium
+    notes: "JISCMail (Jisc) UK academic mailing-list service; outbound authorised via jiscmail.ac.uk. Observed on 1 organisation."
+
+  - id: spf-listserv-lsoft
+    vendor: "LISTSERV (L-Soft)"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "lsoft.com"
+    confidence: medium
+    notes: "L-Soft LISTSERV mailing-list management; outbound authorised via lsoft.com. Observed on 1 organisation."
+
+  - id: spf-zoho-eu
+    vendor: "Zoho Mail"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "zoho.eu"
+    confidence: medium
+    notes: "Zoho Mail (EU data region); outbound authorised via spf.zoho.eu / one.zoho.eu. Observed on 1 organisation."
+
+  - id: spf-sirsidynix
+    vendor: "SirsiDynix"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sirsidynix.net.uk"
+    confidence: medium
+    notes: "SirsiDynix library management (ILS) UK hosting; outbound authorised via sirsidynix.net.uk. Observed on 1 organisation."
+
+  - id: spf-heimdal
+    vendor: "Heimdal Security"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "heimdalsecurity.com"
+    confidence: medium
+    notes: "Heimdal Security email security; outbound authorised via spf-esec-uk.heimdalsecurity.com. Observed on 1 organisation."
+
+  - id: spf-stackmail
+    vendor: "Stackmail (Stack Hosting)"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "stackmail.com"
+    confidence: medium
+    notes: "Stackmail (Stack Hosting UK) business email; outbound authorised via spf.stackmail.com. Observed on 1 organisation."
+
+  - id: spf-greennet
+    vendor: "GreenNet"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "gn.apc.org"
+    confidence: medium
+    notes: "GreenNet (APC) UK not-for-profit ISP; outbound authorised via _spf.gn.apc.org. Observed on 1 organisation."
+
+  - id: spf-engaging-networks
+    vendor: "Engaging Networks"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "e-activist.com"
+    confidence: medium
+    notes: "Engaging Networks non-profit fundraising / advocacy platform; outbound authorised via _spf.e-activist.com (complements the engagingnetworks.app cname entry). Observed on 3 organisations."
+
+  - id: spf-scanscope
+    vendor: "scanscope.net"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "scanscope.net"
+    confidence: medium
+    notes: "scanscope.net shared email-security / filtering relay; outbound authorised via include:scanscope.net. The same filtering infrastructure is referenced by several rebranded email-security products, so the operating vendor is not asserted here. Observed on 2 organisations."
+
+  - id: spf-mtaroutes
+    vendor: "N-able Mail Assure"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "mtaroutes.com"
+    confidence: medium
+    notes: "N-able Mail Assure (SpamExperts) email filtering; outbound authorised via include:spf.mtaroutes.com. Observed on 1 organisation."
+
+  - id: spf-mesh
+    vendor: "Mesh"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "emailsecurity.app"
+    confidence: medium
+    notes: "Mesh email security; outbound authorised via include:spf1.emailsecurity.app. Observed on 1 organisation."
+
+  - id: spf-opalstack
+    vendor: "Opalstack"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "opalstack.com"
+    confidence: medium
+    notes: "Opalstack managed hosting; outbound authorised via include:spf.opalstack.com. Observed on 1 organisation."
+
+  - id: spf-blackbaud-convio
+    vendor: "Blackbaud"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "convio.net"
+    confidence: medium
+    notes: "Blackbaud Luminate Online (formerly Convio) non-profit email; outbound authorised via include:outboundmail.convio.net. Observed on 1 organisation."
+
+  - id: spf-emma
+    vendor: "Emma"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "e2ma.net"
+    confidence: medium
+    notes: "Emma (myemma) email marketing; outbound authorised via include:e2ma.net. Observed on 1 organisation."
+
+  - id: spf-rocketseed
+    vendor: "Rocketseed"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "rocketseed.com"
+    confidence: medium
+    notes: "Rocketseed email-signature / branded-email platform; outbound authorised via include:spf-v6b.rocketseed.com (complements the rocketseed.com cname entry). Observed on 1 organisation."
+
+  - id: spf-ionos-kundenserver
+    vendor: "IONOS"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "kundenserver.de"
+    confidence: medium
+    notes: "IONOS (1&1) hosting / mail; outbound authorised via include:_spf.kundenserver.de, a long-standing 1&1 IONOS sending domain (complements the ionos.com entry). Observed on 1 organisation."
+
+  - id: spf-ionos-perfora
+    vendor: "IONOS"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "perfora.net"
+    confidence: medium
+    notes: "IONOS (1&1) hosting / mail; outbound authorised via include:_spf.perfora.net, a long-standing 1&1 IONOS sending domain (complements the ionos.com entry). Observed on 1 organisation."
+
+  - id: spf-trpcem
+    vendor: "TRP (Fitronics)"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "trpcem.com"
+    confidence: medium
+    notes: "TRP / The Retention People (Fitronics) member-engagement messaging for leisure / fitness operators; outbound authorised via include:spf.trpcem.com. Observed on 1 organisation."
+
+  - id: spf-guru-net-uk
+    vendor: "guru.net.uk"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "guru.net.uk"
+    confidence: medium
+    notes: "guru.net.uk UK hosting / email provider; outbound authorised via include:spf.guru.net.uk. Operating vendor not independently confirmed beyond the domain. Observed on 1 organisation."
+
+  - id: spf-pixl8
+    vendor: "Pixl8"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "pixl8.com"
+    confidence: medium
+    notes: "Pixl8 digital agency hosting (membership / non-profit sites); outbound authorised via include:mailrelay.pixl8.com. Observed on 1 organisation."

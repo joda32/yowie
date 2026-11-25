@@ -4489,3 +4489,427 @@ signatures:
     query: "cr4ce.com"
     confidence: medium
     notes: "Shared awards / grants / challenge-management platform; tenant sites resolve under au.cr4ce.com. Vendor/product identity not independently confirmed; attribution rests on the recurring shared host. Observed on 2 organisations."
+
+  - id: cname-target-salesforce-experience-cloud-site
+    vendor: "Salesforce Experience Cloud"
+    category: "Business Applications"
+    type: cname_target
+    query: "my.site.com"
+    confidence: medium
+    notes: "Salesforce Experience Cloud / Digital Experiences communities and Sites served under <org>.my.site.com (the current replacement for *.force.com public sites). Observed on 1 organisation."
+
+  - id: cname-target-higher-logic-community
+    vendor: "Higher Logic"
+    category: "Community"
+    type: cname_target
+    query: "connectedcommunity.org"
+    confidence: medium
+    notes: "Higher Logic online community platform; member/community sites resolve under <tenant>.connectedcommunity.org. Observed on 1 organisation."
+
+  - id: cname-target-craft-cloud
+    vendor: "Craft CMS"
+    category: "Hosting & CMS"
+    type: cname_target
+    query: "craft.cloud"
+    confidence: medium
+    notes: "Craft Cloud, the first-party serverless hosting for Craft CMS; front-end and assets served via edge.craft.cloud. Observed on 1 organisation."
+
+  - id: cname-target-teamtailor
+    vendor: "Teamtailor"
+    category: "HR & Recruiting"
+    type: cname_target
+    query: "teamtailor.com"
+    confidence: medium
+    notes: "Teamtailor recruitment / applicant-tracking career sites; custom career domains alias to ext.teamtailor.com. Observed on 1 organisation."
+
+  - id: cname-target-kong-portals
+    vendor: "Kong"
+    category: "API Management"
+    type: cname_target
+    query: "kongportals.com"
+    confidence: medium
+    notes: "Kong Konnect developer portal; tenant portals resolve under <id>.<region>.kongportals.com. Observed on 1 organisation."
+
+  - id: cname-target-gumlet
+    vendor: "Gumlet"
+    category: "Infrastructure"
+    type: cname_target
+    query: "gumlet.io"
+    confidence: medium
+    notes: "Gumlet image / video optimisation and delivery CDN; custom media subdomains alias under gumlet.io. Observed on 1 organisation."
+
+  - id: cname-target-hetrixtools
+    vendor: "HetrixTools"
+    category: "Monitoring"
+    type: cname_target
+    query: "hetrixtools.com"
+    confidence: medium
+    notes: "HetrixTools uptime / blacklist monitoring; hosted status pages alias to reports.hetrixtools.com. Observed on 1 organisation."
+
+  - id: cname-target-blocksurvey
+    vendor: "BlockSurvey"
+    category: "Forms & Surveys"
+    type: cname_target
+    query: "blocksurvey.io"
+    confidence: medium
+    notes: "BlockSurvey survey / form platform; custom survey subdomains alias under links.blocksurvey.io. Observed on 1 organisation."
+
+  - id: cname-target-engaging-networks
+    vendor: "Engaging Networks"
+    category: "Fundraising"
+    type: cname_target
+    query: "engagingnetworks.app"
+    confidence: medium
+    notes: "Engaging Networks advocacy / fundraising platform for non-profits; campaign pages resolve under <region>.engagingnetworks.app. Observed on 1 organisation."
+
+  - id: cname-target-joturl
+    vendor: "JotURL"
+    category: "Marketing"
+    type: cname_target
+    query: "joturl.com"
+    confidence: medium
+    notes: "JotURL branded short-link / link-management platform; custom link domains alias to joturl.com. Observed on 1 organisation."
+
+  - id: cname-target-vadoo
+    vendor: "Vadoo"
+    category: "Marketing"
+    type: cname_target
+    query: "vadoo.tv"
+    confidence: medium
+    notes: "Vadoo video hosting / marketing platform; embedded video subdomains alias to api.vadoo.tv. Observed on 1 organisation."
+
+  - id: cname-target-lateshipment
+    vendor: "LateShipment.com"
+    category: "eCommerce"
+    type: cname_target
+    query: "lateshipment.com"
+    confidence: medium
+    notes: "LateShipment.com post-purchase / delivery-tracking platform; branded tracking subdomains alias to track.lateshipment.com. Observed on 1 organisation."
+
+  - id: cname-target-f5-silverline
+    vendor: "F5 Silverline"
+    category: "Security"
+    type: cname_target
+    query: "f5silverline.com"
+    confidence: medium
+    notes: "F5 Silverline managed WAF / DDoS scrubbing; protected hosts resolve into the <pop>.<customer>.gslb.f5silverline.com GSLB namespace. Observed on 1 organisation."
+
+  - id: cname-target-vuture
+    vendor: "Vuture"
+    category: "Marketing"
+    type: cname_target
+    query: "vuture.net"
+    confidence: medium
+    notes: "Vuture (Marigold) email / events marketing for professional-services firms; microsites alias under sites-<customer>.vuture.net. Observed on 1 organisation."
+
+  - id: cname-target-tessitura-tnhs
+    vendor: "Tessitura"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "tnhs.cloud"
+    confidence: medium
+    notes: "Hosted ticketing deployment; CT hostnames follow the Tessitura TNEW (web sales) naming convention under tnhs.cloud. The tnhs.cloud hosting domain is not independently confirmed as Tessitura Network. Observed on 1 organisation."
+
+  - id: cname-target-identityone
+    vendor: "identityONE (Unicard)"
+    category: "Identity & Access"
+    type: cname_target
+    query: "identityone-app.com.au"
+    confidence: medium
+    notes: "Cloud ID-card / identity management hosting; tenant hosts resolve under <org>.identityone-app.com.au. Vendor identity inferred from the identityONE (Unicard) product name and not independently confirmed. Observed on 1 organisation."
+
+  - id: cname-target-arlo
+    vendor: "Arlo"
+    category: "Business Applications"
+    type: cname_target
+    query: "arlo.co"
+    confidence: medium
+    notes: "Arlo training / event management; customer registration subdomains alias to <customer>.arlo.co. Observed on 1 organisation."
+
+  - id: cname-target-genius-sports
+    vendor: "Genius Sports"
+    category: "Marketing"
+    type: cname_target
+    query: "geniussports.com"
+    confidence: medium
+    notes: "Genius Sports fan-engagement / free-to-play platform; club tipping and games sites alias under <club>-tipping.au.f2p.media.geniussports.com. Observed on 2 organisations."
+
+  - id: cname-target-catalyst-koha
+    vendor: "Koha (Catalyst IT)"
+    category: "Business Applications"
+    type: cname_target
+    query: "catalyst-koha.com.au"
+    confidence: medium
+    notes: "Catalyst IT hosted Koha open-source library management; library catalogue and admin subdomains alias under <customer>.catalyst-koha.com.au. Observed on 1 organisation."
+
+  - id: cname-target-chromatic
+    vendor: "Chromatic"
+    category: "Development"
+    type: cname_target
+    query: "chromatic.com"
+    confidence: medium
+    notes: "Chromatic (Storybook) published UI component libraries / visual testing; custom domains alias to domains.chromatic.com. Observed on 1 organisation."
+
+  - id: cname-target-dspacedirect
+    vendor: "DSpaceDirect"
+    category: "Content Management"
+    type: cname_target
+    query: "dspacedirect.org"
+    confidence: medium
+    notes: "DSpaceDirect (LYRASIS) hosted institutional repository; repository subdomains alias to <customer>.dspacedirect.org. Observed on 1 organisation."
+
+  - id: cname-target-exposure
+    vendor: "Exposure"
+    category: "Content Management"
+    type: cname_target
+    query: "exposure.co"
+    confidence: medium
+    notes: "Exposure visual storytelling / publishing platform; custom story domains alias to domains.exposure.co. Observed on 1 organisation."
+
+  - id: cname-target-sitefinity-cloud
+    vendor: "Progress Sitefinity"
+    category: "Content Management"
+    type: cname_target
+    query: "sitefinity.cloud"
+    confidence: medium
+    notes: "Progress Sitefinity CMS cloud hosting; customer sites alias to <customer>.sitefinity.cloud. Observed on 1 organisation."
+
+  - id: cname-target-mighty-networks
+    vendor: "Mighty Networks"
+    category: "Community"
+    type: cname_target
+    query: "mn.co"
+    confidence: medium
+    notes: "Mighty Networks community platform; custom community domains alias to ssl.mn.co. Observed on 1 organisation."
+
+  - id: cname-target-tribal-habits
+    vendor: "Tribal Habits"
+    category: "HR & Learning"
+    type: cname_target
+    query: "tribalhabits.com"
+    confidence: medium
+    notes: "Tribal Habits (Australian) learning / training platform; customer learning portals alias under <customer>.tribalhabits.com. Observed on 1 organisation."
+
+  - id: cname-target-aws-amplify
+    vendor: "AWS Amplify"
+    category: "Infrastructure"
+    type: cname_target
+    query: "amplifyapp.com"
+    confidence: medium
+    notes: "AWS Amplify Hosting; front-end apps served from <id>.amplifyapp.com and fronted by custom domains. Observed on 1 organisation."
+
+  - id: cname-target-aws-app-runner
+    vendor: "AWS App Runner"
+    category: "Infrastructure"
+    type: cname_target
+    query: "awsapprunner.com"
+    confidence: medium
+    notes: "AWS App Runner containerised services; endpoints resolve under <id>.<region>.awsapprunner.com. Observed on 1 organisation."
+
+  - id: cname-target-brevo-mailin
+    vendor: "Brevo"
+    category: "Marketing"
+    type: cname_target
+    query: "mailin.fr"
+    confidence: medium
+    notes: "Brevo (ex-Sendinblue) link-tracking / image-hosting technical domain; tracked-link subdomains alias under r.mailin.fr / img.mailin.fr. Observed on 1 organisation."
+
+  - id: cname-target-hxplatform
+    vendor: "hxplatform.com"
+    category: "Customer Experience"
+    type: cname_target
+    query: "hxplatform.com"
+    confidence: medium
+    notes: "Customer-experience / feedback-survey platform; organisation feedback and survey subdomains alias to aus.hxplatform.com. Operator not independently confirmed. Observed on 2 organisations."
+
+  - id: cname-target-spotler-mailplus
+    vendor: "Spotler Mail+"
+    category: "Marketing"
+    type: cname_target
+    query: "mailplus.nl"
+    confidence: medium
+    notes: "Spotler Mail+ (formerly MailPlus) email marketing; tracked-link subdomains alias to clicks.mailplus.nl. Observed on 2 organisations."
+
+  - id: cname-target-cloudways-sites
+    vendor: "Cloudways"
+    category: "Infrastructure"
+    type: cname_target
+    query: "cloudwayssites.com"
+    confidence: medium
+    notes: "Cloudways managed hosting; customer sites alias to secure.cloudwayssites.com (distinct from cloudways.cloud / cloudwaysapps.com). Observed on 1 organisation."
+
+  - id: cname-target-sourcepoint
+    vendor: "Sourcepoint"
+    category: "Compliance & GRC"
+    type: cname_target
+    query: "privacy-mgmt.com"
+    confidence: medium
+    notes: "Sourcepoint consent-management platform (CMP); consent subdomains alias to hosts under privacy-mgmt.com. Observed on 1 organisation."
+
+  - id: cname-target-totara-cloud
+    vendor: "Totara"
+    category: "HR & Learning"
+    type: cname_target
+    query: "totaracloud.com"
+    confidence: medium
+    notes: "Totara Learning official cloud hosting; customer learning sites alias to <customer>.totaracloud.com. Observed on 1 organisation."
+
+  - id: cname-target-madgex
+    vendor: "Madgex"
+    category: "Business Applications"
+    type: cname_target
+    query: "madgexhosting.net"
+    confidence: medium
+    notes: "Madgex job-board software hosting; customer job boards alias to hosts under madgexhosting.net. Observed on 1 organisation."
+
+  - id: cname-target-mhr-itrent
+    vendor: "MHR iTrent"
+    category: "Human Resources"
+    type: cname_target
+    query: "webitrent.com"
+    confidence: medium
+    notes: "MHR iTrent HR / payroll self-service; customer portals alias to hosts under webitrent.com. Observed on 1 organisation."
+
+  - id: cname-target-messagefocus
+    vendor: "MessageFocus (Adestra)"
+    category: "Marketing"
+    type: cname_target
+    query: "msgfocus.com"
+    confidence: medium
+    notes: "MessageFocus (Adestra / Upland) email marketing; customer mail subdomains alias to hosts under msgfocus.com (complements the msgfocus.com SPF entry). Observed on 1 organisation."
+
+  - id: cname-target-firmstep
+    vendor: "Firmstep (Granicus)"
+    category: "Business Applications"
+    type: cname_target
+    query: "firmstep.com"
+    confidence: medium
+    notes: "Firmstep (Granicus) local-government self-service portals; customer MyAccount sites alias to hosts under firmstep.com (complements the firmstep.com SPF entry). Observed on 1 organisation."
+
+  - id: cname-target-hubspot-cms-eu
+    vendor: "HubSpot"
+    category: "Marketing"
+    type: cname_target
+    query: "hscoscdn-eu1.net"
+    confidence: medium
+    notes: "HubSpot CMS / CDN, EU region; hosted pages resolve under *.sites.hscoscdn-eu1.net (complements the hscoscdn-ap1.net entry). Observed on 1 organisation."
+
+  - id: cname-target-platformsh-edge
+    vendor: "Platform.sh"
+    category: "Infrastructure"
+    type: cname_target
+    query: "platform.sh"
+    confidence: medium
+    notes: "Platform.sh PaaS; project environments resolve under <project>.edge.platform.sh (complements the platformsh.site entry). Observed on 1 organisation."
+
+  - id: cname-target-teachable
+    vendor: "Teachable"
+    category: "Education"
+    type: cname_target
+    query: "teachable.com"
+    confidence: medium
+    notes: "Teachable online-course platform; customer school sites alias to <school>.teachable.com. Observed on 1 organisation."
+
+  - id: cname-target-maileon
+    vendor: "Maileon"
+    category: "Marketing"
+    type: cname_target
+    query: "maileon.com"
+    confidence: medium
+    notes: "Maileon (XQueue) email marketing; customer sending subdomains alias to cname.maileon.com. Observed on 1 organisation."
+
+  - id: cname-target-campaignion
+    vendor: "Campaignion"
+    category: "Fundraising"
+    type: cname_target
+    query: "campaignion.org"
+    confidence: medium
+    notes: "Campaignion (More Onion) non-profit advocacy / campaigning platform; action pages alias to hosts under campaignion.org. Observed on 1 organisation."
+
+  - id: cname-target-eploy
+    vendor: "Eploy"
+    category: "HR & Learning"
+    type: cname_target
+    query: "eploy.net"
+    confidence: medium
+    notes: "Eploy recruitment / applicant-tracking platform; customer careers sites alias to hosts under eploy.net. Observed on 1 organisation."
+
+  - id: cname-target-dxw
+    vendor: "dxw"
+    category: "Infrastructure"
+    type: cname_target
+    query: "dxw.net"
+    confidence: medium
+    notes: "dxw public-sector digital agency hosting; hosted services resolve under <service>.prod.dxw.net. Observed on 1 organisation."
+
+  - id: cname-target-e4education
+    vendor: "e4education"
+    category: "Content Management"
+    type: cname_target
+    query: "e4education.co.uk"
+    confidence: medium
+    notes: "e4education school website platform; school sites alias to hosts under ng2.e4education.co.uk. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-greenhouse-school-websites
+    vendor: "Greenhouse School Websites"
+    category: "Content Management"
+    type: cname_target
+    query: "greenhousecms.co.uk"
+    confidence: medium
+    notes: "Greenhouse School Websites CMS; school sites alias to hosts under greenhousecms.co.uk. Distinct from the Greenhouse recruiting ATS. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-juniper-education
+    vendor: "Juniper Education"
+    category: "Content Management"
+    type: cname_target
+    query: "juniperwebsites.co.uk"
+    confidence: medium
+    notes: "Juniper Education school website platform; school sites alias to hosts under ng2/ng4/ng5.juniperwebsites.co.uk. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-primarysite
+    vendor: "PrimarySite"
+    category: "Content Management"
+    type: cname_target
+    query: "primarysite.net"
+    confidence: medium
+    notes: "PrimarySite school website platform (now part of Juniper Education); school sites alias to production.primarysite.net. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-cleverbox
+    vendor: "Cleverbox"
+    category: "Content Management"
+    type: cname_target
+    query: "cleverbox-hosting.com"
+    confidence: medium
+    notes: "Cleverbox agency hosting (school / charity websites); customer sites alias to hosts under cleverbox-hosting.com. Observed on 1 organisation."
+
+  - id: cname-target-communitybooking
+    vendor: "Community Booking"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "communitybooking.co.uk"
+    confidence: medium
+    notes: "Community Booking venue / room-hire booking platform; customer booking sites alias to <customer>.clients.communitybooking.co.uk. Observed on 1 organisation."
+
+  - id: cname-target-jdi-solutions
+    vendor: "JDi Solutions"
+    category: "Business Applications"
+    type: cname_target
+    query: "jdi-solutions.co.uk"
+    confidence: medium
+    notes: "JDi Solutions hosted local-government services (e.g. planning / consultation portals); customer services alias to hosts under jdi-solutions.co.uk. Observed on 1 organisation."
+
+  - id: cname-target-bang-on
+    vendor: "Bang On"
+    category: "Content Management"
+    type: cname_target
+    query: "bang-on.net"
+    confidence: medium
+    notes: "Bang On digital agency hosting; hosted sites resolve under <site>.live.bang-on.net. Observed on 1 organisation."
+
+  - id: cname-target-idox-directory
+    vendor: "Idox Directory (Open Objects)"
+    category: "Business Applications"
+    type: cname_target
+    query: "oc2.uk"
+    confidence: medium
+    notes: "Idox Directory, formerly the Open Objects platform, for local-authority service directories; customer directories alias to <customer>.oc2.uk. Observed on 1 organisation."

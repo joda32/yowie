@@ -62,6 +62,8 @@ wellness catch finance library linux \
 education \
 interactive tenants rightnow \
 property standard wires \
+defence ethics \
+productivity \
 "
   for d in "${domains[@]}"; do
     # For a subdomain, the first label names the site section, not the

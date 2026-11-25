@@ -471,3 +471,22 @@ signatures:
       contains: "dmarcrua.tmes-anz.trendmicro.com"
     confidence: medium
     notes: "Trend Micro Email Security (ANZ region) managed DMARC reporting; aggregate reports sent to a per-tenant mailbox under dmarcrua.tmes-anz.trendmicro.com. Complements the tmes-anz.trendmicro.com SPF entry. Observed on 1 organisation."
+
+  - id: dmarc-dmarcmanager
+    vendor: "DMARC Manager"
+    category: "DMARC & Email Security"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "dmarcmanager.app"
+    confidence: medium
+    notes: "DMARC Manager managed DMARC reporting; aggregate / forensic reports sent to destinations under rua.eu.dmarcmanager.app / ruf.eu.dmarcmanager.app. Observed on 1 organisation."
+
+  - id: dmarc-dmarcian-eu
+    vendor: "dmarcian"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "dmarcian-eu.com"
+    confidence: medium
+    notes: "dmarcian DMARC reporting, EU region; aggregate reports sent to destinations under ag.dmarcian-eu.com (complements the dmarcian.com / dmarcian-ap entries). Observed on 1 organisation."

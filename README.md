@@ -20,7 +20,7 @@ everyone insists isn't there.
 
 ![Yowie in action](docs/yowie-in-action.png)
 
-**1144 signatures covering 878 vendors** across nine detectors, plus 109 parked
+**1248 signatures covering 962 vendors** across nine detectors, plus 109 parked
 awaiting confirmation. Findings are graded and every one carries the record or
 response that produced it.
 
