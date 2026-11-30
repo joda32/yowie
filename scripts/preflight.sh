@@ -64,6 +64,10 @@ interactive tenants rightnow \
 property standard wires \
 defence ethics \
 productivity \
+corporation \
+biometrics \
+southeast \
+setup \
 "
   for d in "${domains[@]}"; do
     # For a subdomain, the first label names the site section, not the

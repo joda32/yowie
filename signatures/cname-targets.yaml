@@ -4913,3 +4913,1371 @@ signatures:
     query: "oc2.uk"
     confidence: medium
     notes: "Idox Directory, formerly the Open Objects platform, for local-authority service directories; customer directories alias to <customer>.oc2.uk. Observed on 1 organisation."
+
+  - id: cname-target-planet-estream
+    vendor: "Planet eStream"
+    category: "Education"
+    type: cname_target
+    query: "planetestream.com"
+    confidence: medium
+    notes: "Planet eStream video / media platform for education and public sector; customer media sites alias to <customer>.planetestream.com. Observed on 2 organisations."
+
+  - id: cname-target-4nc
+    vendor: "g.4nc.io"
+    category: "Infrastructure"
+    type: cname_target
+    query: "g.4nc.io"
+    confidence: medium
+    notes: "Shared session-border-controller / voice hosting; endpoints resolve under sbc<NN>.g.4nc.io. Operating vendor not identified, but the host is shared across unrelated organisations. Observed on 2 organisations."
+
+  - id: cname-target-smartsurvey
+    vendor: "SmartSurvey"
+    category: "Analytics"
+    type: cname_target
+    query: "smartsurvey.co.uk"
+    confidence: medium
+    notes: "SmartSurvey UK survey platform; customer survey subdomains alias to cname.smartsurvey.co.uk / customdomain.smartsurvey.co.uk. Observed on 1 organisation."
+
+  - id: cname-target-flywire
+    vendor: "Flywire"
+    category: "Payments"
+    type: cname_target
+    query: "flywire.com"
+    confidence: medium
+    notes: "Flywire (WPM) education payment gateway; customer payment subdomains alias to paymentgateway.wpm.flywire.com. Observed on 1 organisation."
+
+  - id: cname-target-e-shot
+    vendor: "e-shot"
+    category: "Marketing"
+    type: cname_target
+    query: "e-shot.org"
+    confidence: medium
+    notes: "e-shot UK email-marketing platform; customer landing / preference pages alias to hosts under e-shot.org. Observed on 1 organisation."
+
+  - id: cname-target-assemble
+    vendor: "Assemble"
+    category: "HR & Learning"
+    type: cname_target
+    query: "goassemble.com"
+    confidence: medium
+    notes: "Assemble volunteer-management platform; customer volunteer portals alias to <customer>.goassemble.com. Observed on 1 organisation."
+
+  - id: cname-target-eschools
+    vendor: "eSchools"
+    category: "Content Management"
+    type: cname_target
+    query: "eschools.co.uk"
+    confidence: medium
+    notes: "eSchools school website / MIS platform; school sites alias to domains.eschools.co.uk. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-eschools-websites
+    vendor: "eSchools"
+    category: "Content Management"
+    type: cname_target
+    query: "eschoolswebsites.com"
+    confidence: medium
+    notes: "eSchools school website platform (alternate hosting domain); school sites alias to domains.eschoolswebsites.com. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-schooljotter
+    vendor: "School Jotter (Webanywhere)"
+    category: "Content Management"
+    type: cname_target
+    query: "schooljotter2.com"
+    confidence: medium
+    notes: "School Jotter (Webanywhere) school website platform; school sites alias to hosts under schooljotter2.com. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-greenschoolsonline
+    vendor: "Green Schools Online"
+    category: "Content Management"
+    type: cname_target
+    query: "greenschoolsonline.co.uk"
+    confidence: medium
+    notes: "Green Schools Online school website platform; school sites alias to <school>.greenschoolsonline.co.uk. Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-occ
+    vendor: "Oxford Computer Consultants"
+    category: "Business Applications"
+    type: cname_target
+    query: "occsites.co.uk"
+    confidence: medium
+    notes: "Oxford Computer Consultants (OCC, now System C) local-government social-care software; hosted services alias to hosts under occsites.co.uk. Observed on 1 organisation."
+
+  - id: cname-target-bloomreach-cloud
+    vendor: "Bloomreach"
+    category: "Content Management"
+    type: cname_target
+    query: "bloomreach.cloud"
+    confidence: medium
+    notes: "Bloomreach content / commerce API, cloud region; customer API hosts alias to <customer>.bloomreach.cloud (complements the bloomreach.co entry). Observed on 1 organisation."
+
+  - id: cname-target-desk365
+    vendor: "Desk365"
+    category: "Service Desk"
+    type: cname_target
+    query: "desk365.io"
+    confidence: medium
+    notes: "Desk365 helpdesk / support portal; customer portals alias to hosts under desk365.io. Observed on 1 organisation."
+
+  - id: cname-target-radware-cloud
+    vendor: "Radware"
+    category: "Infrastructure"
+    type: cname_target
+    query: "radwarecloud.net"
+    confidence: medium
+    notes: "Radware Cloud (WAF / CDN / DDoS protection); protected sites alias to <id>.v1.radwarecloud.net. Observed on 1 organisation."
+
+  - id: cname-target-schooljotter3
+    vendor: "School Jotter (Webanywhere)"
+    category: "Content Management"
+    type: cname_target
+    query: "schooljotter3.com"
+    confidence: medium
+    notes: "School Jotter (Webanywhere) school website platform, newer hosting domain; school sites alias to balance.schooljotter3.com (complements the schooljotter2.com entry). Observed on 1 organisation (several schools under one authority)."
+
+  - id: cname-target-sorted
+    vendor: "Sorted"
+    category: "eCommerce"
+    type: cname_target
+    query: "sorted.com"
+    confidence: medium
+    notes: "Sorted delivery-tracking platform; customer tracking subdomains alias to customtracking.sorted.com. Observed on 1 organisation."
+
+  - id: cname-target-tradetracker
+    vendor: "TradeTracker"
+    category: "Marketing"
+    type: cname_target
+    query: "tradetracker.net"
+    confidence: medium
+    notes: "TradeTracker affiliate-marketing network; customer deal / tracking subdomains alias to hosts under tradetracker.net. Observed on 1 organisation."
+
+  - id: cname-target-whitelabeldating
+    vendor: "White Label Dating"
+    category: "Business Applications"
+    type: cname_target
+    query: "whitelabeldating.com"
+    confidence: medium
+    notes: "White Label Dating (Venntro) hosted dating sites; customer sites alias to alias<N>.whitelabeldating.com. Observed on 1 organisation."
+
+  - id: cname-target-interact
+    vendor: "Interact"
+    category: "Collaboration"
+    type: cname_target
+    query: "interactgo.com"
+    confidence: medium
+    notes: "Interact intranet platform; customer intranets alias to <region>-<id>-<customer>.interactgo.com. Observed on 1 organisation."
+
+  - id: cname-target-checkly
+    vendor: "Checkly"
+    category: "Monitoring"
+    type: cname_target
+    query: "checkly-dashboards.com"
+    confidence: medium
+    notes: "Checkly synthetic-monitoring platform; hosted public status dashboards are served from checkly-dashboards.com. Observed on 1 organisation."
+
+  - id: cname-target-data-crypt
+    vendor: "data-crypt.com"
+    category: "Marketing"
+    type: cname_target
+    query: "data-crypt.com"
+    confidence: medium
+    notes: "Email-marketing click-tracking and asset delivery; branded comms subdomains alias to track / assets / notrack hosts under <label>.c.data-crypt.com. The operating ESP is not asserted here. Observed on 1 organisation."
+
+  - id: cname-target-digitickets
+    vendor: "DigiTickets"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "digitickets.co.uk"
+    confidence: medium
+    notes: "DigiTickets (Digital Ticketing Systems) attraction ticketing; branded ticketing sites alias to customdomain.digitickets.co.uk. Observed on 1 organisation."
+
+  - id: cname-target-smartify
+    vendor: "Smartify"
+    category: "Content Management"
+    type: cname_target
+    query: "smartify.org"
+    confidence: medium
+    notes: "Smartify museum and gallery guide platform; hosted tours alias to subdomains of smartify.org. Observed on 1 organisation."
+
+  - id: cname-target-qrstudio
+    vendor: "QR Code Studio"
+    category: "Marketing"
+    type: cname_target
+    query: "qrstud.io"
+    confidence: medium
+    notes: "QR Code Studio (qrstud.io) QR-code management; tracked short codes resolve through qrstud.io. Observed on 1 organisation."
+
+  - id: cname-target-therevenuelabs
+    vendor: "The Revenue Labs"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "therevenuelabs.com"
+    confidence: medium
+    notes: "The Revenue Labs ticketing-commerce platform; customer apps alias to <id>-app.therevenuelabs.com. Observed on 1 organisation."
+
+  - id: cname-target-capture
+    vendor: "Capture"
+    category: "Content Management"
+    type: cname_target
+    query: "captureweb.co.uk"
+    confidence: medium
+    notes: "Capture digital asset management (cultural-heritage image libraries); customer media sites alias to <customer>.captureweb.co.uk. Observed on 1 organisation."
+
+  - id: cname-target-kineodns
+    vendor: "Kineo"
+    category: "Business Applications"
+    type: cname_target
+    query: "kineodns.com"
+    confidence: medium
+    notes: "Kineo managed learning platform; hosted LMS instances alias to <customer>.kineodns.com (complements the kineoplatforms.net entry). Observed on 1 organisation."
+
+  - id: cname-target-spektrix
+    vendor: "Spektrix"
+    category: "Business Applications"
+    type: cname_target
+    query: "spektrix.com"
+    confidence: medium
+    notes: "Spektrix arts-sector CRM and ticketing; customer environments alias to customers.spektrix.com (complements the spektrix.com SPF entry). Observed on 1 organisation."
+
+  - id: cname-target-courseleaf
+    vendor: "CourseLeaf"
+    category: "Education"
+    type: cname_target
+    query: "courseleaf.com"
+    confidence: medium
+    notes: "CourseLeaf (Leepfrog) academic catalog and course-catalog management software; hosted catalogs alias to <customer>-public.courseleaf.com. Observed on 2 organisations."
+
+  - id: cname-target-presspage
+    vendor: "PressPage"
+    category: "Marketing"
+    type: cname_target
+    query: "presspage.com"
+    confidence: medium
+    notes: "PressPage newsroom and PR platform; hosted newsrooms alias to ssl-client.presspage.com. Observed on 2 organisations."
+
+  - id: cname-target-absorb
+    vendor: "Absorb LMS"
+    category: "HR & Learning"
+    type: cname_target
+    query: "absorbtraining.com"
+    confidence: medium
+    notes: "Absorb LMS; hosted learning sites alias to <customer>.absorbtraining.com. Observed on 1 organisation."
+
+  - id: cname-target-acalog
+    vendor: "Acalog"
+    category: "Education"
+    type: cname_target
+    query: "acalog.com"
+    confidence: medium
+    notes: "Acalog (Modern Campus) academic catalog; hosted catalogs alias to <customer>.catalog.acalog.com. Observed on 1 organisation."
+
+  - id: cname-target-almabase
+    vendor: "Almabase"
+    category: "Education"
+    type: cname_target
+    query: "almabaseapp.com"
+    confidence: medium
+    notes: "Almabase alumni-engagement platform; hosted alumni sites alias to <customer>.almabaseapp.com. Observed on 1 organisation."
+
+  - id: cname-target-campuslabs
+    vendor: "Campus Labs"
+    category: "Education"
+    type: cname_target
+    query: "campuslabs.com"
+    confidence: medium
+    notes: "Campus Labs (Anthology) student engagement and assessment; hosted sites alias to <feature>vanity.campuslabs.com. Observed on 1 organisation."
+
+  - id: cname-target-collegiatelink
+    vendor: "Campus Labs"
+    category: "Education"
+    type: cname_target
+    query: "collegiatelink.net"
+    confidence: medium
+    notes: "Campus Labs (Anthology Engage, formerly CollegiateLink) student-involvement platform; hosted sites alias to <id>.collegiatelink.net. Observed on 1 organisation."
+
+  - id: cname-target-civicplus
+    vendor: "CivicPlus"
+    category: "Content Management"
+    type: cname_target
+    query: "civicplus.io"
+    confidence: medium
+    notes: "CivicPlus local-government website platform; hosted municipal sites alias to <tier>.civicplus.io. Observed on 1 organisation."
+
+  - id: cname-target-edlio
+    vendor: "Edlio"
+    category: "Education"
+    type: cname_target
+    query: "edliocloud.com"
+    confidence: medium
+    notes: "Edlio K-12 school website platform; hosted school sites alias to <customer>.sites.edliocloud.com. Observed on 1 organisation."
+
+  - id: cname-target-elevator
+    vendor: "Elevator"
+    category: "Content Management"
+    type: cname_target
+    query: "elevatorapp.net"
+    confidence: medium
+    notes: "Elevator open-source digital asset management; hosted DAM instances alias to <customer>-prod.elevatorapp.net. Observed on 1 organisation."
+
+  - id: cname-target-epic
+    vendor: "Epic Systems"
+    category: "Business Applications"
+    type: cname_target
+    query: "epichosted.com"
+    confidence: medium
+    notes: "Epic Systems hosted healthcare applications (MyChart / Care Everywhere); portals alias to <app>.<id>.epichosted.com. Observed on 1 organisation."
+
+  - id: cname-target-finalsite
+    vendor: "Finalsite"
+    category: "Content Management"
+    type: cname_target
+    query: "finalsite.com"
+    confidence: medium
+    notes: "Finalsite school website and CMS platform; hosted sites alias to <customer>.finalsite.com. Observed on 1 organisation."
+
+  - id: cname-target-hubspot-na2
+    vendor: "HubSpot"
+    category: "Marketing"
+    type: cname_target
+    query: "hscoscdn-na2.net"
+    confidence: medium
+    notes: "HubSpot CMS content delivery, North America region; hosted pages alias to <id>.group<N>.sites.hscoscdn-na2.net (complements the hscoscdn-ap1.net / hscoscdn-eu1.net entries). Observed on 1 organisation."
+
+  - id: cname-target-indexdata
+    vendor: "Index Data"
+    category: "Education"
+    type: cname_target
+    query: "indexdata.com"
+    confidence: medium
+    notes: "Index Data library discovery (FOLIO / VuFind); hosted catalogues alias to <customer>.folio.indexdata.com. Observed on 1 organisation."
+
+  - id: cname-target-infinitecampus
+    vendor: "Infinite Campus"
+    category: "Education"
+    type: cname_target
+    query: "infinitecampus.org"
+    confidence: medium
+    notes: "Infinite Campus K-12 student information system; hosted district portals alias to <customer>.infinitecampus.org. Observed on 1 organisation."
+
+  - id: cname-target-longsight
+    vendor: "Longsight"
+    category: "Education"
+    type: cname_target
+    query: "longsight.com"
+    confidence: medium
+    notes: "Longsight managed Sakai LMS hosting; hosted instances alias to <customer>-prod.longsight.com. Observed on 1 organisation."
+
+  - id: cname-target-lumapps
+    vendor: "LumApps"
+    category: "Collaboration"
+    type: cname_target
+    query: "lumapps.com"
+    confidence: medium
+    notes: "LumApps employee-experience intranet; hosted intranets alias to org-<id>.app.lumapps.com. Observed on 1 organisation."
+
+  - id: cname-target-ploud
+    vendor: "Ploud"
+    category: "Content Management"
+    type: cname_target
+    query: "ploud.net"
+    confidence: medium
+    notes: "Ploud library website CMS (Plone); hosted library sites alias to <customer>.ploud.net. Observed on 1 organisation."
+
+  - id: cname-target-schoology
+    vendor: "Schoology"
+    category: "Education"
+    type: cname_target
+    query: "schoology.com"
+    confidence: medium
+    notes: "Schoology (PowerSchool) learning management; hosted sites alias to <customer>-ssl.schoology.com / domain-ssl.schoology.com. Observed on 1 organisation."
+
+  - id: cname-target-schoolinsites
+    vendor: "SchoolInsites"
+    category: "Education"
+    type: cname_target
+    query: "schoolinsites.com"
+    confidence: medium
+    notes: "SchoolInsites K-12 school website platform; hosted sites alias to <customer>.schoolinsites.com. Observed on 1 organisation."
+
+  - id: cname-target-sharpschool
+    vendor: "SharpSchool"
+    category: "Content Management"
+    type: cname_target
+    query: "sharpschool.com"
+    confidence: medium
+    notes: "SharpSchool (Finalsite) school website platform; hosted sites alias to hosted<N>sni<N>.sharpschool.com. Observed on 1 organisation."
+
+  - id: cname-target-parentsquare-smartsites
+    vendor: "ParentSquare"
+    category: "Education"
+    type: cname_target
+    query: "smartsiteshost.com"
+    confidence: medium
+    notes: "ParentSquare Smart Sites K-12 website platform; hosted district sites alias to <customer>.smartsiteshost.com. Observed on 1 organisation."
+
+  - id: cname-target-spectrumemp
+    vendor: "Spectrum EMP"
+    category: "Education"
+    type: cname_target
+    query: "spectrumemp.com"
+    confidence: medium
+    notes: "Spectrum EMP (Liaison) enrollment-marketing platform; hosted campaign sites alias to <customer>.spectrumemp.com. Observed on 1 organisation."
+
+  - id: cname-target-thoughtindustries
+    vendor: "Thought Industries"
+    category: "HR & Learning"
+    type: cname_target
+    query: "thoughtindustries.com"
+    confidence: medium
+    notes: "Thought Industries customer-education LMS; hosted academies alias to <customer>.thoughtindustries.com. Observed on 1 organisation."
+
+  - id: cname-target-vfairs
+    vendor: "vFairs"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "vfairs.com"
+    confidence: medium
+    notes: "vFairs virtual and hybrid events; hosted event sites alias to events.vfairs.com. Observed on 1 organisation."
+
+  - id: cname-target-cloudgov
+    vendor: "cloud.gov"
+    category: "Infrastructure"
+    type: cname_target
+    query: "cloud.gov"
+    confidence: medium
+    notes: "cloud.gov (GSA) government platform-as-a-service; hosted agency apps alias to <app>.external-domains-production.cloud.gov. Observed on 1 organisation."
+
+  - id: cname-target-programmapper
+    vendor: "Program Pathways Mapper"
+    category: "Education"
+    type: cname_target
+    query: "programmapper.ws"
+    confidence: medium
+    notes: "Program Pathways Mapper (Foundation for California Community Colleges) degree-pathway tool; hosted maps alias to <customer>.programmapper.ws. Observed on 1 organisation."
+
+  - id: cname-target-cloudcard
+    vendor: "CloudCard"
+    category: "Education"
+    type: cname_target
+    query: "onlinephotosubmission.com"
+    confidence: medium
+    notes: "CloudCard campus-card online photo submission; hosted submission sites alias to <customer>.onlinephotosubmission.com. Observed on 1 organisation."
+
+  - id: cname-target-servicenow-gov
+    vendor: "ServiceNow"
+    category: "Service Desk"
+    type: cname_target
+    query: "servicenowservices.com"
+    confidence: medium
+    notes: "ServiceNow US government cloud instances; hosted portals alias to <customer>.servicenowservices.com (complements the service-now.com entry). Observed on 1 organisation."
+
+  - id: cname-target-spark451-sites
+    vendor: "Spark451"
+    category: "Marketing"
+    type: cname_target
+    query: "sites.451.io"
+    confidence: medium
+    notes: "Spark451 (Jenzabar) higher-education enrollment-marketing microsites; hosted pages alias to <customer>.page451.sites.451.io. Observed on 1 organisation."
+
+  - id: cname-target-spark451-sparksites
+    vendor: "Spark451"
+    category: "Marketing"
+    type: cname_target
+    query: "sparksites.io"
+    confidence: medium
+    notes: "Spark451 (Jenzabar) higher-education microsites; hosted apply / visit pages alias to <customer>451.sparksites.io. Observed on 1 organisation."
+
+  - id: cname-target-technolutions
+    vendor: "Technolutions"
+    category: "Education"
+    type: cname_target
+    query: "technolutions.net"
+    confidence: medium
+    notes: "Technolutions Slate admissions and engagement CRM; hosted apply / giving / success pages alias to cluster.technolutions.net. Complements the technolutions.net SPF entry. Observed on 3 organisations."
+
+  - id: cname-target-socrata-com
+    vendor: "Tyler Technologies (Socrata)"
+    category: "Business Applications"
+    type: cname_target
+    query: "socrata.com"
+    confidence: medium
+    notes: "Tyler Data & Insights (Socrata) open-data and performance dashboards; org subdomains alias to tenant hosts under socrata.com. Complements the socrata.net entry. Observed on 2 organisations."
+
+  - id: cname-target-govdelivery
+    vendor: "Granicus"
+    category: "Business Applications"
+    type: cname_target
+    query: "govdelivery.com"
+    confidence: medium
+    notes: "Granicus GovDelivery subscription and digital-communications pages; org subdomains alias to hosts under links.govdelivery.com / service.govdelivery.com. Complements the govdelivery.com SPF entry. Observed on 1 organisation."
+
+  - id: cname-target-studioabroad
+    vendor: "Terra Dotta"
+    category: "Business Applications"
+    type: cname_target
+    query: "studioabroad.com"
+    confidence: medium
+    notes: "Terra Dotta StudioAbroad education-abroad portal; org subdomains alias to <tenant>.studioabroad.com. Complements the terradotta.com entry. Observed on 1 organisation."
+
+  - id: cname-target-azurefd-us
+    vendor: "Azure Front Door"
+    category: "Infrastructure"
+    type: cname_target
+    query: "azurefd.us"
+    confidence: medium
+    notes: "Microsoft Azure Front Door, US Government cloud edge; org hosts alias to an endpoint under azurefd.us (government counterpart of azurefd.net). Observed on 1 organisation."
+
+  - id: cname-target-jenzabarcloud
+    vendor: "Jenzabar"
+    category: "Business Applications"
+    type: cname_target
+    query: "jenzabarcloud.com"
+    confidence: medium
+    notes: "Jenzabar higher-education ERP and portal hosting; org portals alias to tenant hosts under jenzabarcloud.com. Observed on 1 organisation."
+
+  - id: cname-target-campusnexus
+    vendor: "Anthology"
+    category: "Education"
+    type: cname_target
+    query: "campusnexus.cloud"
+    confidence: medium
+    notes: "Anthology Student (CampusNexus) student information system; org forms and portals alias to hosts under campusnexus.cloud. Observed on 1 organisation."
+
+  - id: cname-target-coursedog
+    vendor: "Coursedog"
+    category: "Education"
+    type: cname_target
+    query: "coursedog.com"
+    confidence: medium
+    notes: "Coursedog class-scheduling and academic-operations platform; hosted event and catalog pages alias to prod-public-events.coursedog.com. Observed on 2 organisations."
+
+  - id: cname-target-innosoftfusion
+    vendor: "Innosoft Fusion"
+    category: "Business Applications"
+    type: cname_target
+    query: "innosoftfusion.com"
+    confidence: medium
+    notes: "Innosoft Fusion (ACTIVE Network) campus recreation management; org subdomains alias to <customer>.innosoftfusion.com. Observed on 2 organisations."
+
+  - id: cname-target-peopleadmin
+    vendor: "PeopleAdmin"
+    category: "Human Resources"
+    type: cname_target
+    query: "peopleadmin.com"
+    confidence: medium
+    notes: "PeopleAdmin (PowerSchool) higher-education HR and applicant tracking; hosted job boards alias to <customer>.peopleadmin.com. Observed on 1 organisation."
+
+  - id: cname-target-teamdynamix
+    vendor: "TeamDynamix"
+    category: "Service Desk"
+    type: cname_target
+    query: "teamdynamix.com"
+    confidence: medium
+    notes: "TeamDynamix IT service and project management; org service portals alias to hosts under teamdynamix.com. Observed on 1 organisation."
+
+  - id: cname-target-givecampus
+    vendor: "GiveCampus"
+    category: "Education"
+    type: cname_target
+    query: "givecampus.com"
+    confidence: medium
+    notes: "GiveCampus higher-education fundraising and advancement; hosted giving pages alias to branded.givecampus.com. Observed on 1 organisation."
+
+  - id: cname-target-starrez
+    vendor: "StarRez"
+    category: "Business Applications"
+    type: cname_target
+    query: "starrezhousing.com"
+    confidence: medium
+    notes: "StarRez student housing and residential-life management; org portals alias to <customer>.starrezhousing.com. Observed on 1 organisation."
+
+  - id: cname-target-reclaim-hosting
+    vendor: "Reclaim Hosting"
+    category: "Infrastructure"
+    type: cname_target
+    query: "reclaim.hosting"
+    confidence: medium
+    notes: "Reclaim Hosting managed web hosting for education; org sites alias to tenant hosts under reclaim.hosting. Observed on 1 organisation."
+
+  - id: cname-target-oclc
+    vendor: "OCLC"
+    category: "Content Management"
+    type: cname_target
+    query: "oclc.org"
+    confidence: medium
+    notes: "OCLC CONTENTdm digital-collection hosting; library collections alias to hosts under contentdm.oclc.org. Observed on 1 organisation."
+
+  - id: cname-target-revize
+    vendor: "Revize"
+    category: "Content Management"
+    type: cname_target
+    query: "revizesites.com"
+    confidence: medium
+    notes: "Revize government website CMS; hosted municipal sites alias to <tenant>.revizesites.com. Observed on 1 organisation."
+
+  - id: cname-target-truenorthlogic
+    vendor: "PowerSchool (TrueNorthLogic)"
+    category: "Education"
+    type: cname_target
+    query: "truenorthlogic.com"
+    confidence: medium
+    notes: "PowerSchool TrueNorthLogic (educator effectiveness and professional learning); org instances alias to <tenant>.truenorthlogic.com. Observed on 1 organisation."
+
+  - id: cname-target-bywater
+    vendor: "ByWater Solutions"
+    category: "Business Applications"
+    type: cname_target
+    query: "bywatersolutions.com"
+    confidence: medium
+    notes: "ByWater Solutions hosted Koha integrated library system; library catalogs alias to <customer>.bywatersolutions.com. Observed on 1 organisation."
+
+  - id: cname-target-libraryh3lp
+    vendor: "LibraryH3lp"
+    category: "Communications"
+    type: cname_target
+    query: "libraryh3lp.com"
+    confidence: medium
+    notes: "LibraryH3lp library chat and reference service; org chat widgets alias to hosts under ask.libraryh3lp.com. Observed on 1 organisation."
+
+  - id: cname-target-statusgator
+    vendor: "StatusGator"
+    category: "Monitoring"
+    type: cname_target
+    query: "statusgator.app"
+    confidence: medium
+    notes: "StatusGator hosted status pages; org status pages alias to <id>.statusgator.app. Observed on 1 organisation."
+
+  - id: cname-target-rentcollegepads
+    vendor: "Rent College Pads"
+    category: "Business Applications"
+    type: cname_target
+    query: "rentcollegepads.com"
+    confidence: medium
+    notes: "Rent College Pads off-campus student housing marketplace; org housing sites alias to <customer>.rentcollegepads.com. Observed on 1 organisation."
+
+  - id: cname-target-dreamapply
+    vendor: "DreamApply"
+    category: "Education"
+    type: cname_target
+    query: "dreamapply.com"
+    confidence: medium
+    notes: "DreamApply admissions and recruitment platform; org apply portals alias to <shard>.dreamapply.com. Observed on 1 organisation."
+
+  - id: cname-target-cleancatalog
+    vendor: "Clean Catalog"
+    category: "Education"
+    type: cname_target
+    query: "cleancatalog.io"
+    confidence: medium
+    notes: "Clean Catalog academic-catalog software for colleges; hosted catalogs alias to tenant hosts under cleancatalog.io. Observed on 1 organisation."
+
+  - id: cname-target-atlas-sys
+    vendor: "Atlas Systems"
+    category: "Business Applications"
+    type: cname_target
+    query: "atlas-sys.com"
+    confidence: medium
+    notes: "Atlas Systems hosting of library and archives systems (Aeon, ArchivesSpace); org instances alias to hosts under as.atlas-sys.com. Observed on 1 organisation."
+
+  - id: cname-target-atriumcampus
+    vendor: "Atrium Campus"
+    category: "Business Applications"
+    type: cname_target
+    query: "atriumcampus.com"
+    confidence: medium
+    notes: "Atrium Campus cloud campus-card and identity management; org card portals alias to hosts under atriumcampus.com. Observed on 1 organisation."
+
+  - id: cname-target-gouconnect
+    vendor: "uConnect"
+    category: "Education"
+    type: cname_target
+    query: "gouconnect.com"
+    confidence: medium
+    notes: "uConnect virtual career center for higher education; org career sites alias to <customer>.hosting.gouconnect.com. Observed on 1 organisation."
+
+  - id: cname-target-oasis-lms
+    vendor: "OasisLMS"
+    category: "HR & Learning"
+    type: cname_target
+    query: "oasis-lms.com"
+    confidence: medium
+    notes: "OasisLMS learning management for associations and continuing education; org LMS instances alias to <customer>.oasis-lms.com. Observed on 1 organisation."
+
+  - id: cname-target-adgorientation
+    vendor: "Advantage Design Group"
+    category: "Education"
+    type: cname_target
+    query: "adgorientation.com"
+    confidence: medium
+    notes: "Advantage Design Group online student orientation; org orientation sites are wrapped as <org-subdomain>.adgorientation.com. Observed on 1 organisation."
+
+  - id: cname-target-moderncampus
+    vendor: "Modern Campus"
+    category: "Education"
+    type: cname_target
+    query: "moderncampus.net"
+    confidence: medium
+    notes: "Modern Campus (Destiny One) continuing-education registration and catalog; org catalogs alias to <tenant>.destinyone.moderncampus.net. Observed on 1 organisation."
+
+  - id: cname-target-memberzone
+    vendor: "GrowthZone"
+    category: "Business Applications"
+    type: cname_target
+    query: "memberzone.org"
+    confidence: medium
+    notes: "GrowthZone (MemberZone) association-management member portals; org portals alias to hosts under memberzone.org. Pairs with the growthzoneapp.com SPF entry. Observed on 1 organisation."
+
+  - id: cname-target-spidrtech
+    vendor: "SPIDR Tech (Versaterm)"
+    category: "Communications"
+    type: cname_target
+    query: "spidrtech.com"
+    confidence: medium
+    notes: "SPIDR Tech (Versaterm CommunityConnect) public-safety community engagement; agency portals alias to hosts under engage.spidrtech.com. Observed on 1 organisation."
+
+  - id: cname-target-nametaghosted
+    vendor: "Nametag"
+    category: "Identity & Secrets"
+    type: cname_target
+    query: "nametaghosted.com"
+    confidence: medium
+    notes: "Nametag identity verification for helpdesk and account re-verification; org verification pages alias to hosts under nametaghosted.com. Observed on 1 organisation."
+
+  - id: cname-target-cirrusidentity
+    vendor: "Cirrus Identity"
+    category: "Identity & Secrets"
+    type: cname_target
+    query: "cirrusidentity.com"
+    confidence: medium
+    notes: "Cirrus Identity federation bridge and proxy for higher-education SSO (InCommon / eduGAIN); org login hosts alias to <tenant>.bridge.cirrusidentity.com. Observed on 1 organisation."
+
+  - id: cname-target-galaxydigital
+    vendor: "Galaxy Digital"
+    category: "Business Applications"
+    type: cname_target
+    query: "galaxydigital.com"
+    confidence: medium
+    notes: "Galaxy Digital Get Connected volunteer-management platform; org volunteer portals alias to <customer>.galaxydigital.com. Observed on 1 organisation."
+
+  - id: cname-target-lyrtech
+    vendor: "LYRASIS"
+    category: "Business Applications"
+    type: cname_target
+    query: "lyrtech.org"
+    confidence: medium
+    notes: "LYRASIS hosted ArchivesSpace and related library/archives systems; org instances alias to as-prod-<customer>.lyrtech.org. Complements the dspacedirect.org entry. Observed on 1 organisation."
+
+  - id: cname-target-mbsinsite
+    vendor: "MBS"
+    category: "eCommerce"
+    type: cname_target
+    query: "mbsinsite.com"
+    confidence: medium
+    notes: "MBS (Barnes & Noble Education) college-store and course-materials management; hosted bookstore sites alias to saas.mbsinsite.com. Observed on 1 organisation."
+
+  - id: cname-target-oneaegis
+    vendor: "OneAegis"
+    category: "Compliance & GRC"
+    type: cname_target
+    query: "oneaegis.com"
+    confidence: medium
+    notes: "OneAegis (formerly IRBNet) research-compliance and IRB management; org instances alias to <customer>.oneaegis.com. Observed on 1 organisation."
+
+  - id: cname-target-reclaimhosting
+    vendor: "Reclaim Hosting"
+    category: "Infrastructure"
+    type: cname_target
+    query: "reclaimhosting.com"
+    confidence: medium
+    notes: "Reclaim Hosting Domain of One's Own and managed web hosting for education; student/org sites alias to <institution>.reclaimhosting.com. Complements the reclaim.hosting entry. Observed on 1 organisation."
+
+  - id: cname-target-redirect-pizza
+    vendor: "redirect.pizza"
+    category: "Infrastructure"
+    type: cname_target
+    query: "redirect.pizza"
+    confidence: medium
+    notes: "redirect.pizza managed URL redirection service; org hostnames alias to edge.redirect.pizza. Observed on 1 organisation."
+
+  - id: cname-target-sprypoint
+    vendor: "SpryPoint"
+    category: "Business Applications"
+    type: cname_target
+    query: "sprypoint.com"
+    confidence: medium
+    notes: "SpryPoint SpryCIS utility billing and customer-information system for municipal utilities; org self-service portals alias to spryengage-<customer>-prod.sprypoint.com. Observed on 1 organisation."
+
+  - id: cname-target-statushub
+    vendor: "StatusHub"
+    category: "Monitoring"
+    type: cname_target
+    query: "statushub.io"
+    confidence: medium
+    notes: "StatusHub hosted status pages; org status pages alias to <id>.statushub.io. Observed on 1 organisation."
+
+  - id: cname-target-core-highered
+    vendor: "CORE Higher Education"
+    category: "HR & Learning"
+    type: cname_target
+    query: "core.edu"
+    confidence: medium
+    notes: "CORE Higher Education (CORE ELMS, now PeopleGrove) experiential and clinical learning management; org instances alias to <customer>-b2b.core.edu. Observed on 1 organisation."
+
+  - id: cname-target-strikingly
+    vendor: "Strikingly"
+    category: "Content Management"
+    type: cname_target
+    query: "strikinglydns.com"
+    confidence: medium
+    notes: "Strikingly website builder; hosted sites alias to <host>.s.strikinglydns.com. Observed on 1 organisation."
+
+  - id: cname-target-serverdata
+    vendor: "Intermedia"
+    category: "Email"
+    type: cname_target
+    query: "serverdata.net"
+    confidence: medium
+    notes: "Intermedia hosted Exchange; org autodiscover and mail hosts alias to exchange endpoints under serverdata.net. Complements the intermedia.com.au SPF entry. Observed on 1 organisation."
+
+  - id: cname-target-kajabi
+    vendor: "Kajabi"
+    category: "HR & Learning"
+    type: cname_target
+    query: "kajabi.com"
+    confidence: medium
+    notes: "Kajabi online-course and membership platform; hosted course sites alias to ssl.kajabi.com. Observed on 1 organisation."
+
+  - id: cname-target-k15t-app
+    vendor: "K15t"
+    category: "Business Applications"
+    type: cname_target
+    query: "k15t.app"
+    confidence: medium
+    notes: "K15t Scroll Viewport documentation sites (Atlassian ecosystem); published docs alias to <id>.sites-<n>.viewport.k15t.app. Complements the k15t.com entry. Observed on 1 organisation."
+
+  - id: cname-target-granicusgovaccess
+    vendor: "Granicus"
+    category: "Business Applications"
+    type: cname_target
+    query: "granicusgovaccess.net"
+    confidence: medium
+    notes: "Granicus govAccess government website hosting; org public sites alias to hosts under granicusgovaccess.net. Complements the granicusgovaccess.net SPF entry. Observed on 1 organisation."
+
+  - id: cname-target-cervis
+    vendor: "CERVIS Technologies"
+    category: "Business Applications"
+    type: cname_target
+    query: "cervistech.com"
+    confidence: medium
+    notes: "CERVIS Technologies web-based volunteer and event management; org volunteer portals alias to hosts under cervistech.com. Observed on 1 organisation."
+
+  - id: cname-target-citizenlab
+    vendor: "CitizenLab"
+    category: "Community Engagement"
+    type: cname_target
+    query: "citizenlab.eu"
+    confidence: medium
+    notes: "CitizenLab (Go Vocal) civic-participation and community-engagement platform; org engagement sites alias to <id>.forward.citizenlab.eu. Observed on 1 organisation."
+
+  - id: cname-target-cybeready
+    vendor: "CybeReady"
+    category: "Security"
+    type: cname_target
+    query: "cybeready.net"
+    confidence: medium
+    notes: "CybeReady security-awareness and phishing-simulation training; org awareness portals alias to hosts under cybeready.net. Observed on 1 organisation."
+
+  - id: cname-target-degreesight
+    vendor: "DegreeSight"
+    category: "Education"
+    type: cname_target
+    query: "degreesight.com"
+    confidence: medium
+    notes: "DegreeSight transfer-credit evaluation platform for higher education; org transfer portals alias to platform.degreesight.com. Observed on 1 organisation."
+
+  - id: cname-target-fourwaves
+    vendor: "Fourwaves"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "fourwaves.com"
+    confidence: medium
+    notes: "Fourwaves scientific-conference and event management; org event sites alias to hosts under fourwaves.com (e.g. domains.fourwaves.com). Observed on 1 organisation."
+
+  - id: cname-target-hund
+    vendor: "Hund"
+    category: "Monitoring"
+    type: cname_target
+    query: "hund.io"
+    confidence: medium
+    notes: "Hund hosted status pages; org status sites alias to <customer>.hund.io. Observed on 1 organisation."
+
+  - id: cname-target-mediasite
+    vendor: "Sonic Foundry (Mediasite)"
+    category: "Education"
+    type: cname_target
+    query: "mediasite.com"
+    confidence: medium
+    notes: "Sonic Foundry Mediasite video capture and lecture-capture platform; org media portals alias to <customer>.mediasite.com. Observed on 1 organisation."
+
+  - id: cname-target-ucroo
+    vendor: "Ucroo"
+    category: "Education"
+    type: cname_target
+    query: "ucroo.org"
+    confidence: medium
+    notes: "Ucroo (Campus) digital-campus and student-engagement platform; org portals alias to hosts under ucroo.org (e.g. <customer>.ucroo.org). Observed on 1 organisation."
+
+  - id: cname-target-traccloud
+    vendor: "Redrock (TracCloud)"
+    category: "Education"
+    type: cname_target
+    query: "trac.cloud"
+    confidence: medium
+    notes: "Redrock Software TracCloud scheduling and record-keeping for tutoring, writing and academic-support centres; org portals alias to hosts under trac.cloud (e.g. aws.east.<n>.trac.cloud). Observed on 2 organisations."
+
+  - id: cname-target-easydmarc
+    vendor: "EasyDMARC"
+    category: "Email Security"
+    type: cname_target
+    query: "easydmarc.pro"
+    confidence: medium
+    notes: "EasyDMARC hosted MTA-STS policy; org mta-sts.<domain> records alias to <domain>_mta_sts.easydmarc.pro. Complements the EasyDMARC SPF and DMARC entries. Observed on 2 organisations."
+
+  - id: cname-target-360alumni
+    vendor: "360Alumni"
+    category: "Community"
+    type: cname_target
+    query: "360alumni.com"
+    confidence: medium
+    notes: "360Alumni alumni-community and engagement platform; org alumni portals alias to client.360alumni.com. Observed on 1 organisation."
+
+  - id: cname-target-certain
+    vendor: "Certain"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "certain.com"
+    confidence: medium
+    notes: "Certain event-management platform; org event sites alias to <customer>.certain.com. Observed on 1 organisation."
+
+  - id: cname-target-imodules
+    vendor: "iModules"
+    category: "Fundraising"
+    type: cname_target
+    query: "imodules.com"
+    confidence: medium
+    notes: "iModules (Anthology Encompass) advancement and alumni-engagement platform; org advancement sites alias to hosts under imodules.com (e.g. nonhosted.imodules.com, ssl<n>.imodules.com). Observed on 1 organisation."
+
+  - id: cname-target-sidearm
+    vendor: "SIDEARM Sports"
+    category: "Content Management"
+    type: cname_target
+    query: "sidearmsports.com"
+    confidence: medium
+    notes: "SIDEARM Sports (Learfield) college-athletics websites; org athletics sites alias to <customer>.sidearmsports.com. Observed on 1 organisation."
+
+  - id: cname-target-socure
+    vendor: "Socure"
+    category: "Identity & Secrets"
+    type: cname_target
+    query: "socure.us"
+    confidence: medium
+    notes: "Socure identity-verification; org verification endpoints alias to <customer>.socure.us. Observed on 1 organisation."
+
+  - id: cname-target-stellic
+    vendor: "Stellic"
+    category: "Education"
+    type: cname_target
+    query: "stellic.com"
+    confidence: medium
+    notes: "Stellic academic-planning and degree-audit platform; org portals alias to <customer>.stellic.com. Observed on 1 organisation."
+
+  - id: cname-target-appsanywhere
+    vendor: "AppsAnywhere"
+    category: "Education"
+    type: cname_target
+    query: "appsanywhere.online"
+    confidence: medium
+    notes: "AppsAnywhere application-delivery platform for universities; org application portals alias to <customer>.appsanywhere.online. Observed on 1 organisation."
+
+  - id: cname-target-nextrequest
+    vendor: "NextRequest"
+    category: "Business Applications"
+    type: cname_target
+    query: "nextrequest.com"
+    confidence: medium
+    notes: "NextRequest (CivicPlus) public-records request platform; org records portals alias to customdomains.nextrequest.com. Observed on 1 organisation."
+
+  - id: cname-target-smartfile
+    vendor: "SmartFile"
+    category: "Managed File Transfer"
+    type: cname_target
+    query: "smartfile.com"
+    confidence: medium
+    notes: "SmartFile managed file transfer; org file portals alias to <customer>.custom.smartfile.com. Observed on 1 organisation."
+
+  - id: cname-target-pgcalc
+    vendor: "PG Calc"
+    category: "Fundraising"
+    type: cname_target
+    query: "pgcalc.com"
+    confidence: medium
+    notes: "PG Calc planned-giving calculations and marketing; org planned-giving sites alias to cname.pgcalc.com. Observed on 1 organisation."
+
+  - id: cname-target-pendo
+    vendor: "Pendo"
+    category: "Analytics"
+    type: cname_target
+    query: "pendo.io"
+    confidence: medium
+    notes: "Pendo product-analytics and in-app guides; org content/data endpoints alias to <id>-content.customer.pendo.io and <id>-data.customer.pendo.io. Complements the pendo-domain-verification DNS entry. Observed on 1 organisation."
+
+  - id: cname-target-verityiq
+    vendor: "VerityIQ"
+    category: "Education"
+    type: cname_target
+    query: "verityiq.com"
+    confidence: medium
+    notes: "VerityIQ student-information and student-lifecycle platform for career/vocational schools; org portals alias to hosts under verityiq.com. Observed on 1 organisation."
+
+  - id: cname-target-ogopendata
+    vendor: "OpenGov"
+    category: "Business Applications"
+    type: cname_target
+    query: "ogopendata.com"
+    confidence: medium
+    notes: "OpenGov open-data portal (CKAN-based, formerly Ontodia); org open-data sites alias to <customer>.ogopendata.com. Observed on 1 organisation."
+
+  - id: cname-target-learninghouse
+    vendor: "Learning House"
+    category: "Education"
+    type: cname_target
+    query: "learninghouse.com"
+    confidence: medium
+    notes: "The Learning House online-programme management (OPM); org online-learning portals alias to hosts under learninghouse.com (e.g. <customer>.olc.learninghouse.com). Observed on 1 organisation."
+
+  - id: cname-target-giftlegacydns
+    vendor: "Crescendo Interactive"
+    category: "Marketing"
+    type: cname_target
+    query: "giftlegacydns.com"
+    confidence: medium
+    notes: "Crescendo Interactive planned-giving marketing; org planned-giving sites alias to secure.giftlegacydns.com. Complements the giftlegacy.com SPF entry. Observed on 1 organisation."
+
+  - id: cname-target-spark451-io
+    vendor: "Spark451"
+    category: "Marketing"
+    type: cname_target
+    query: "spark451.io"
+    confidence: medium
+    notes: "Spark451 higher-education marketing; org microsites alias to hosts under spark451.io. Complements the sparksites.io and spark451 SPF entries. Observed on 1 organisation."
+
+  - id: cname-target-scalefunder
+    vendor: "GiveCampus"
+    category: "Education"
+    type: cname_target
+    query: "scalefunder-service.net"
+    confidence: medium
+    notes: "GiveCampus ScaleFunder crowdfunding and giving-day platform; org crowdfunding sites alias to hosts under scalefunder-service.net. Complements the givecampus.com entry. Observed on 1 organisation."
+
+  - id: cname-target-gitlab-dedicated
+    vendor: "GitLab"
+    category: "Development"
+    type: cname_target
+    query: "gitlab-dedicated.us"
+    confidence: medium
+    notes: "GitLab Dedicated single-tenant SaaS (US government regions); org GitLab endpoints alias to hosts under gitlab-dedicated.us (e.g. <service>.<tenant>.gitlab-dedicated.us). Observed on 1 organisation."
+
+  - id: cname-target-lambdasolutions
+    vendor: "Lambda Solutions"
+    category: "HR & Learning"
+    type: cname_target
+    query: "lambdasolutionscloud.net"
+    confidence: medium
+    notes: "Lambda Solutions managed Moodle/Totara LMS hosting; org learning portals alias to <customer>.lambdasolutionscloud.net. Observed on 1 organisation."
+
+  - id: cname-target-bbcust
+    vendor: "Blackbaud"
+    category: "Fundraising"
+    type: cname_target
+    query: "bbcust.com"
+    confidence: medium
+    notes: "Blackbaud NetCommunity hosted giving and community sites; org donation pages alias to <id>.bbnc.bbcust.com. Complements the blackbaud.com, blackbaud.net, convio.net, academicworks.com and akaraisin.com entries. Observed on 1 organisation."
+
+  - id: cname-target-bomgar
+    vendor: "BeyondTrust"
+    category: "Remote Access"
+    type: cname_target
+    query: "bomgarcloud.com"
+    confidence: medium
+    notes: "BeyondTrust (Bomgar) remote-support service; org remote-support portals alias to <tenant>.bomgarcloud.com. Observed on 1 organisation."
+
+  - id: cname-target-clerkbase
+    vendor: "ClerkBase"
+    category: "Business Applications"
+    type: cname_target
+    query: "clerkbase.com"
+    confidence: medium
+    notes: "ClerkBase municipal clerk and legislative-records hosting; org records sites alias to hosts under clerkbase.com. Observed on 1 organisation."
+
+  - id: cname-target-dspace-express
+    vendor: "Atmire"
+    category: "Content Management"
+    type: cname_target
+    query: "dspace-express.com"
+    confidence: medium
+    notes: "Atmire DSpace Express hosted institutional repository; org repositories alias to <customer>.cname.dspace-express.com. Observed on 1 organisation."
+
+  - id: cname-target-external-share
+    vendor: "External Share"
+    category: "Collaboration"
+    type: cname_target
+    query: "external-share.com"
+    confidence: medium
+    notes: "External Share external sharing for Atlassian Confluence; org shared spaces alias to confluence.external-share.com. Observed on 1 organisation."
+
+  - id: cname-target-feathr
+    vendor: "Feathr"
+    category: "Marketing"
+    type: cname_target
+    query: "feathr.co"
+    confidence: medium
+    notes: "Feathr nonprofit and event marketing; org microsites alias to hosts under feathr.co (e.g. domains.feathr.co). Observed on 1 organisation."
+
+  - id: cname-target-helpscoutdocs
+    vendor: "Help Scout"
+    category: "Knowledge Base"
+    type: cname_target
+    query: "helpscoutdocs.com"
+    confidence: medium
+    notes: "Help Scout Docs knowledge base; org help sites alias to <customer>.helpscoutdocs.com. Observed on 1 organisation."
+
+  - id: cname-target-imarketsmart
+    vendor: "MarketSmart"
+    category: "Fundraising"
+    type: cname_target
+    query: "imarketsmart.com"
+    confidence: medium
+    notes: "MarketSmart (iMarketSmart) donor-engagement microsites; org planned-giving sites alias to hosts under imarketsmart.com (e.g. microsites.imarketsmart.com). Observed on 1 organisation."
+
+  - id: cname-target-joomag
+    vendor: "Joomag"
+    category: "Publishing"
+    type: cname_target
+    query: "joomag.com"
+    confidence: medium
+    notes: "Joomag digital-publishing platform; org publication sites alias to domains.joomag.com. Observed on 1 organisation."
+
+  - id: cname-target-mail2world
+    vendor: "Mail2World"
+    category: "Email"
+    type: cname_target
+    query: "mail2world.com"
+    confidence: medium
+    notes: "Mail2World hosted email (alumni/vanity mail); org mail portals alias to <customer>.mail2world.com. Observed on 1 organisation."
+
+  - id: cname-target-nofraud
+    vendor: "NoFraud"
+    category: "Bot & Fraud Protection"
+    type: cname_target
+    query: "nofraud.com"
+    confidence: medium
+    notes: "NoFraud ecommerce fraud-prevention; org verification endpoints alias to verify-proxy.nofraud.com. Observed on 1 organisation."
+
+  - id: cname-target-optimizely-edge
+    vendor: "Optimizely"
+    category: "Analytics"
+    type: cname_target
+    query: "optimizely-edge.com"
+    confidence: medium
+    notes: "Optimizely experimentation and edge delivery; org experimentation endpoints alias to cname.optimizely-edge.com. Observed on 1 organisation."
+
+  - id: cname-target-resourcespace
+    vendor: "ResourceSpace"
+    category: "DAM & Brand"
+    type: cname_target
+    query: "resourcespace.com"
+    confidence: medium
+    notes: "ResourceSpace (Montala) digital-asset management; org DAM portals alias to <customer>.resourcespace.com. Observed on 1 organisation."
+
+  - id: cname-target-seamlessdocs
+    vendor: "GovOS"
+    category: "Business Applications"
+    type: cname_target
+    query: "seamlessdocs.com"
+    confidence: medium
+    notes: "GovOS Studio (formerly SeamlessDocs) government online-forms platform; org form portals alias to <customer>.seamlessdocs.com. Observed on 1 organisation."
+
+  - id: cname-target-tind
+    vendor: "TIND"
+    category: "Content Management"
+    type: cname_target
+    query: "tind.io"
+    confidence: medium
+    notes: "TIND library-services and institutional-repository platform; org library sites alias to <customer>.lb.service.tind.io. Observed on 1 organisation."
+
+  - id: cname-target-vaave
+    vendor: "Vaave"
+    category: "Community"
+    type: cname_target
+    query: "vaave.co"
+    confidence: medium
+    notes: "Vaave alumni-management and engagement platform; org alumni portals alias to hosts under vaave.co (e.g. hs.vaave.co). Observed on 1 organisation."
+
+  - id: cname-target-ifsight
+    vendor: "Interpersonal Frequency"
+    category: "Hosting & CMS"
+    type: cname_target
+    query: "ifsight.net"
+    confidence: medium
+    notes: "Interpersonal Frequency (I.F.) managed Drupal hosting for government; org public sites served through hosts under ifsight.net. Observed on 1 organisation."
+
+  - id: cname-target-dudesolutions
+    vendor: "Brightly (Dude Solutions)"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "dudesolutions.com"
+    confidence: medium
+    notes: "Brightly (formerly Dude Solutions) Event Manager facility-scheduling and event calendar; org event/calendar sites alias to hosts under dudesolutions.com (e.g. events.<org>). Observed on 1 organisation."
+
+  - id: cname-target-grip-events
+    vendor: "Grip"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "grip.events"
+    confidence: medium
+    notes: "Grip AI-powered event matchmaking and networking platform; org event apps alias to hosts under grip.events (e.g. matchmakingNN.grip.events). Observed on 1 organisation."
+
+  - id: cname-target-healtheintent
+    vendor: "Oracle Health (Cerner HealtheIntent)"
+    category: "Healthcare"
+    type: cname_target
+    query: "healtheintent.com"
+    confidence: medium
+    notes: "Oracle Health (Cerner) HealtheIntent population-health platform; org patient portals alias to tenant hosts under healtheintent.com, whose zone is delegated to Cerner nameservers. Observed on 1 organisation."
+
+  - id: cname-target-lwcal
+    vendor: "White Whale (LiveWhale)"
+    category: "Content Management"
+    type: cname_target
+    query: "lwcal.com"
+    confidence: medium
+    notes: "White Whale Web Services LiveWhale Calendar for higher education; org calendar sites alias to tenant hosts under lwcal.com. Observed on 1 organisation."
+
+  - id: cname-target-matrixlms
+    vendor: "CYPHER Learning (MATRIX LMS)"
+    category: "HR & Learning"
+    type: cname_target
+    query: "matrixlms.com"
+    confidence: medium
+    notes: "CYPHER Learning MATRIX LMS; org learning portals alias to forwarding hosts under matrixlms.com. Observed on 1 organisation."
+
+  - id: cname-target-modolabs
+    vendor: "Modo Labs"
+    category: "Education"
+    type: cname_target
+    query: "modolabs.net"
+    confidence: medium
+    notes: "Modo Labs (Modo Campus / Kurogo) campus mobile-app platform; org mobile sites alias to tenant hosts under modolabs.net (e.g. <org>-prod.modolabs.net). Observed on 1 organisation."
+
+  - id: cname-target-pantheon-edge
+    vendor: "Pantheon"
+    category: "Hosting & CMS"
+    type: cname_target
+    query: "edge.pantheon.io"
+    confidence: medium
+    notes: "Pantheon WebOps edge CDN; org sites front through hosts under edge.pantheon.io, complementing the pantheonsite.io cname and spf.pantheon.io entries. Observed on 1 organisation."
+
+  - id: cname-target-prismaaccess
+    vendor: "Palo Alto Networks (Prisma Access)"
+    category: "Remote Access"
+    type: cname_target
+    query: "prismaaccess.com"
+    confidence: medium
+    notes: "Palo Alto Networks Prisma Access (SASE / GlobalProtect) secure remote access; org access portals alias to tenant hosts under prismaaccess.com (e.g. <org>.fed.prismaaccess.com). Observed on 1 organisation."
+
+  - id: cname-target-ringmd
+    vendor: "RingMD"
+    category: "Healthcare"
+    type: cname_target
+    query: "ringmd.com"
+    confidence: medium
+    notes: "RingMD turnkey telemedicine platform for government telehealth; org telehealth sites alias to tenant hosts under ringmd.com. Observed on 1 organisation."
+
+  - id: cname-target-koios
+    vendor: "Koios"
+    category: "Marketing"
+    type: cname_target
+    query: "koios.co"
+    confidence: medium
+    notes: "Koios library-discovery and patron-outreach platform; org learning/library sites alias to hosts under koios.co (e.g. learn.koios.co). Attribution is from the delegated zone; the exact product module is not confirmed. Observed on 1 organisation."
+
+  - id: cname-target-destinysolutions
+    vendor: "Modern Campus (Destiny One)"
+    category: "Education"
+    type: cname_target
+    query: "destinysolutions.com"
+    confidence: medium
+    notes: "Modern Campus (formerly Destiny Solutions) Destiny One continuing-education SIS; org continuing-ed portals alias to tenant hosts under destinysolutions.com (e.g. <org>pv.destinysolutions.com). Observed on 2 organisations."
+
+  - id: cname-target-augusoft
+    vendor: "Augusoft (Lumens)"
+    category: "Education"
+    type: cname_target
+    query: "augusoft.net"
+    confidence: medium
+    notes: "Augusoft Lumens continuing-education registration and enrolment (now Modern Campus); org registration sites alias to tenant hosts under augusoft.net (e.g. <org>.augusoft.net). Observed on 1 organisation."
+
+  - id: cname-target-classy
+    vendor: "Classy (GoFundMe)"
+    category: "Fundraising"
+    type: cname_target
+    query: "classy.org"
+    confidence: medium
+    notes: "Classy (GoFundMe) nonprofit fundraising and donation pages; org giving sites alias to hosts under classy.org (e.g. vanity.classy.org). Observed on 1 organisation."
+
+  - id: cname-target-localist
+    vendor: "Localist (Concept3D)"
+    category: "Scheduling & Events"
+    type: cname_target
+    query: "localist.com"
+    confidence: medium
+    notes: "Localist (Concept3D) higher-education event calendar; org event sites alias to tenant hosts under localist.com (e.g. <org>.enterprise.localist.com). Observed on 1 organisation."
+
+  - id: cname-target-preservica
+    vendor: "Preservica"
+    category: "Content Management"
+    type: cname_target
+    query: "preservica.com"
+    confidence: medium
+    notes: "Preservica cloud digital-preservation and archive access; org digital-collections sites alias to tenant hosts under preservica.com (e.g. <org>.access.preservica.com). Observed on 1 organisation."
+
+  - id: cname-target-rebrandly
+    vendor: "Rebrandly"
+    category: "Marketing"
+    type: cname_target
+    query: "rebrandlydomain.com"
+    confidence: medium
+    notes: "Rebrandly branded-link management; org short-link hosts alias to rebrandlydomain.com. Observed on 1 organisation."
+
+  - id: cname-target-applytojob
+    vendor: "JazzHR"
+    category: "HR & Recruiting"
+    type: cname_target
+    query: "applytojob.com"
+    confidence: medium
+    notes: "JazzHR (ApplyToJob) recruiting and applicant tracking; org careers sites alias to tenant hosts under applytojob.com (e.g. <org>.applytojob.com). Observed on 1 organisation."
+
+  - id: cname-target-vercel-zeit
+    vendor: "Vercel"
+    category: "Hosting & CMS"
+    type: cname_target
+    query: "zeit.co"
+    confidence: medium
+    notes: "Vercel legacy Zeit alias domain; org sites alias to hosts under zeit.co, whose zone is delegated to Vercel nameservers, complementing the vercel-dns.com entries. Observed on 1 organisation."
+
+  - id: cname-target-discourse-dnssec
+    vendor: "Discourse"
+    category: "Community"
+    type: cname_target
+    query: "dnssec-hosted-by-discourse.com"
+    confidence: medium
+    notes: "Discourse managed forum hosting (DNSSEC-signed variant domain); org community forums alias to tenant hosts under dnssec-hosted-by-discourse.com, complementing the discourse.cloud and hosted-by-discourse.com entries. Observed on 1 organisation."

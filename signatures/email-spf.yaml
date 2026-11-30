@@ -4370,3 +4370,923 @@ signatures:
       contains: "pixl8.com"
     confidence: medium
     notes: "Pixl8 digital agency hosting (membership / non-profit sites); outbound authorised via include:mailrelay.pixl8.com. Observed on 1 organisation."
+
+  - id: spf-clearswift
+    vendor: "Clearswift (Fortra)"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "clearswift.net"
+    confidence: medium
+    notes: "Clearswift (Fortra) email encryption / security gateway; outbound authorised via a:encryption<N>uk.clearswift.net. Observed on 1 organisation."
+
+  - id: spf-eventsforce
+    vendor: "Eventsforce"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "eventsforce.net"
+    confidence: medium
+    notes: "Eventsforce event-management platform; outbound authorised via include:spf.eventsforce.net. Observed on 1 organisation."
+
+  - id: spf-flywire
+    vendor: "Flywire"
+    category: "Payments"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "wpm.flywire.com"
+    confidence: medium
+    notes: "Flywire (WPM) education payments; outbound authorised via include:wpm.flywire.com (complements the flywire.com cname entry). Observed on 1 organisation."
+
+  - id: spf-mhr-midlandhr
+    vendor: "MHR iTrent"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "midlandhr.co.uk"
+    confidence: medium
+    notes: "MHR (MidlandHR) iTrent HR / payroll; outbound authorised via include:mailgate.midlandhr.co.uk (complements the webitrent.com cname entry). Observed on 1 organisation."
+
+  - id: spf-bluqube
+    vendor: "bluQube"
+    category: "Finance & Procurement"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "bluqube.co.uk"
+    confidence: medium
+    notes: "bluQube accounting / finance software (Symmetry Ltd); system mail authorised via include:gateway.bluqube.co.uk. Observed on 1 organisation."
+
+  - id: spf-bluqube-symmetry
+    vendor: "bluQube"
+    category: "Finance & Procurement"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "symmetry.co.uk"
+    confidence: medium
+    notes: "bluQube accounting / finance software; system mail authorised via include:gateway.symmetry.co.uk, the developer (Symmetry Ltd) domain behind bluQube. Observed on 1 organisation."
+
+  - id: spf-claranet
+    vendor: "Claranet"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "clara.net"
+    confidence: medium
+    notes: "Claranet UK managed hosting / ISP; outbound authorised via include:spf-claramail.mail.eu.clara.net. Observed on 1 organisation."
+
+  - id: spf-occ
+    vendor: "Oxford Computer Consultants"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "occsites.co.uk"
+    confidence: medium
+    notes: "Oxford Computer Consultants (OCC) hosted local-government services; outbound authorised via include:spf.occsites.co.uk (complements the occsites.co.uk cname entry). Observed on 1 organisation."
+
+  - id: spf-salesforce-marketing-cloud-bounce
+    vendor: "Salesforce Marketing Cloud"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "bnc.salesforce.com"
+    confidence: medium
+    notes: "Salesforce Marketing Cloud; outbound authorised via a per-tenant include ending <tenant>.bnc.salesforce.com. Observed on 1 organisation."
+
+  - id: spf-premier-software
+    vendor: "Premier Software"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "premiersoftware.co.uk"
+    confidence: medium
+    notes: "Premier Software (Core) spa / leisure management; outbound authorised via include:spf.premiersoftware.co.uk. Observed on 1 organisation."
+
+  - id: spf-automattic
+    vendor: "Automattic (WP Cloud)"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "_spf.automattic.com"
+    confidence: medium
+    notes: "Automattic (WordPress VIP / managed hosting); outbound authorised via include:_spf.automattic.com (complements the wpcloud.com entry). Observed on 1 organisation."
+
+  - id: spf-tessian-checkrecipient
+    vendor: "Tessian"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "getcheckrecipient.com"
+    confidence: medium
+    notes: "Tessian (formerly CheckRecipient) email security; outbound authorised via include ending <id>-spf.mta.getcheckrecipient.com (complements the tessian-gw.com entry). Observed on 1 organisation."
+
+  - id: spf-edgepilot
+    vendor: "EdgePilot"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "edgepilot.com"
+    confidence: medium
+    notes: "EdgePilot email / URL security; outbound authorised via include:edgepilot.com. Observed on 1 organisation."
+
+  - id: spf-egress-reader
+    vendor: "Egress"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "reader.egress.com"
+    confidence: medium
+    notes: "Egress secure email (Reader); outbound authorised via include:reader.egress.com (complements the defend.egress.com entry). Observed on 1 organisation."
+
+  - id: spf-pantheon
+    vendor: "Pantheon"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "spf.pantheon.io"
+    confidence: medium
+    notes: "Pantheon WebOps hosting; outbound authorised via include:spf.pantheon.io (complements the pantheonsite.io cname entry). Observed on 1 organisation."
+
+  - id: spf-xledger
+    vendor: "Xledger"
+    category: "Finance & Procurement"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "xledger.net"
+    confidence: medium
+    notes: "Xledger cloud finance / ERP; outbound authorised via include:spf.xledger.net. Observed on 1 organisation."
+
+  - id: spf-accesspaysuite
+    vendor: "Access PaySuite"
+    category: "Payments"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "accesspaysuite.com"
+    confidence: medium
+    notes: "Access PaySuite (The Access Group) direct-debit / payments; outbound authorised via include:out.accesspaysuite.com. Observed on 1 organisation."
+
+  - id: spf-whistl
+    vendor: "Whistl"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "whistl.co.uk"
+    confidence: medium
+    notes: "Whistl mailing / data services; outbound authorised via a:mailserver-<site>.whistl.co.uk. Observed on 1 organisation."
+
+  - id: spf-libraesva
+    vendor: "Libraesva"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "esvacloud.com"
+    confidence: medium
+    notes: "Libraesva email security gateway (cloud); outbound authorised via include:spf.esvacloud.com (esvacloud.com redirects to libraesva.com). Observed on 1 organisation."
+
+  - id: spf-civic-computing
+    vendor: "Civic (Civic Computing)"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "civiccomputing.com"
+    confidence: medium
+    notes: "Civic (Civic Computing, Edinburgh) digital services / Cookie Control; outbound authorised via include:spf.civiccomputing.com. Observed on 1 organisation."
+
+  - id: spf-views-substance
+    vendor: "Views (Substance)"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "viewsapp.net"
+    confidence: medium
+    notes: "Views (Substance) charity outcomes / impact-monitoring platform; outbound authorised via include:spf.viewsapp.net. Observed on 1 organisation."
+
+  - id: spf-semble-heydoc
+    vendor: "Semble (Heydoc)"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "heydoc.co.uk"
+    confidence: medium
+    notes: "Semble (formerly Heydoc) healthcare practice-management platform; outbound authorised via include:email.heydoc.co.uk. Observed on 1 organisation."
+
+  - id: spf-worldapp-keysurvey
+    vendor: "WorldAPP"
+    category: "Analytics"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "keysurvey.com"
+    confidence: medium
+    notes: "WorldAPP Key Survey; outbound authorised via a:spf.keysurvey.com. Observed on 1 organisation."
+
+  - id: spf-worldapp
+    vendor: "WorldAPP"
+    category: "Analytics"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "worldapp.com"
+    confidence: medium
+    notes: "WorldAPP (Key Survey / Form.com); outbound authorised via include:spf<N>.worldapp.com. Observed on 1 organisation."
+
+  - id: spf-emaillabs
+    vendor: "EmailLabs"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "emaillabs.co"
+    confidence: medium
+    notes: "EmailLabs (Vercom) transactional email; outbound authorised via include:_spf.emaillabs.co. Observed on 1 organisation."
+
+  - id: spf-cirqahosting
+    vendor: "IS Oxford"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "cirqahosting.com"
+    confidence: medium
+    notes: "IS Oxford Heritage Cirqa library management, hosted service; outbound authorised via include:cirqahosting.com. Observed on 1 organisation."
+
+  - id: spf-dnsexit
+    vendor: "DNSExit"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "dnsexit.com"
+    confidence: medium
+    notes: "DNSExit DNS and email relay; outbound authorised via include:dnsexit.com. Observed on 1 organisation."
+
+  - id: spf-learningpool
+    vendor: "Learning Pool"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "learningpool.com"
+    confidence: medium
+    notes: "Learning Pool LMS; outbound authorised via include:email.learningpool.com. Observed on 1 organisation."
+
+  - id: spf-tawk
+    vendor: "tawk.to"
+    category: "Customer Experience"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "tawk.email"
+    confidence: medium
+    notes: "tawk.to live chat and notification email; outbound authorised via a:mta.tawk.email and include:<customer>.p.tawk.email. Observed on 1 organisation."
+
+  - id: spf-seatgeekenterprise
+    vendor: "SeatGeek Enterprise"
+    category: "Scheduling & Events"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "seatgeekenterprise.co.uk"
+    confidence: medium
+    notes: "SeatGeek Enterprise (SRO) ticketing; outbound authorised via include:spf.seatgeekenterprise.co.uk. Observed on 1 organisation."
+
+  - id: spf-ontinuity
+    vendor: "Ontinuity"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "ontinuity.co.uk"
+    confidence: medium
+    notes: "Ontinuity UK hosting and hosted email; outbound authorised via include:spf.ontinuity.co.uk. Observed on 1 organisation."
+
+  - id: spf-klaviyo-spf
+    vendor: "Klaviyo"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "klaviyo.com"
+    confidence: medium
+    notes: "Klaviyo email marketing; outbound authorised via include:spf.klaviyo.com (complements the klaviyodns.com entry). Observed on 1 organisation."
+
+  - id: spf-touchnet
+    vendor: "TouchNet"
+    category: "Payments"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "touchnet.com"
+    confidence: medium
+    notes: "TouchNet (Global Payments) campus commerce; outbound authorised via include:_tuf-spf.touchnet.com. Observed on 2 organisations."
+
+  - id: spf-cashnet
+    vendor: "Transact"
+    category: "Payments"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "cashnet.com"
+    confidence: medium
+    notes: "Transact CASHNet campus payments; outbound authorised via include:cust-spf.cashnet.com. Observed on 2 organisations."
+
+  - id: spf-symplicity
+    vendor: "Symplicity"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "symplicity.com"
+    confidence: medium
+    notes: "Symplicity career-services and student-services platform; outbound authorised via include:spf.symplicity.com / spf3.symplicity.com. Observed on 2 organisations."
+
+  - id: spf-academicworks
+    vendor: "Blackbaud"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "academicworks.com"
+    confidence: medium
+    notes: "Blackbaud AcademicWorks scholarship management; outbound authorised via include:_spf.academicworks.com. Observed on 1 organisation."
+
+  - id: spf-govdelivery
+    vendor: "Granicus"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "govdelivery.com"
+    confidence: medium
+    notes: "Granicus GovDelivery government communications; outbound authorised via include:service.govdelivery.com. Observed on 1 organisation."
+
+  - id: spf-grantstreet
+    vendor: "Grant Street Group"
+    category: "Payments"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "grantstreet.com"
+    confidence: medium
+    notes: "Grant Street Group government payments and tax; outbound authorised via include:<customer>.spf.grantstreet.com. Observed on 1 organisation."
+
+  - id: spf-hobsons
+    vendor: "Hobsons"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "hobsonsmail.com"
+    confidence: medium
+    notes: "Hobsons (EAB) student-success and admissions platform; outbound authorised via include:hobsonsmail.com. Observed on 1 organisation."
+
+  - id: spf-technolutions
+    vendor: "Technolutions"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "technolutions.net"
+    confidence: medium
+    notes: "Technolutions Slate admissions CRM; outbound authorised via include:technolutions.net. Observed on 1 organisation."
+
+  - id: spf-collegenet
+    vendor: "CollegeNET"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "collegenet.com"
+    confidence: medium
+    notes: "CollegeNET admissions and scheduling; outbound authorised via a:mx.collegenet.com. Observed on 1 organisation."
+
+  - id: spf-sendpost
+    vendor: "SendPost"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sendpost.info"
+    confidence: medium
+    notes: "SendPost cloud email delivery; outbound authorised via include:sp.sendpost.info. Observed on 1 organisation."
+
+  - id: spf-mip
+    vendor: "MIP Fund Accounting"
+    category: "Finance & Procurement"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "cloud.mip.com"
+    confidence: medium
+    notes: "MIP Fund Accounting (Community Brands) nonprofit accounting; outbound authorised via include:spf.cloud.mip.com. Observed on 1 organisation."
+
+  - id: spf-spark451
+    vendor: "Spark451"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sparkmail.org"
+    confidence: medium
+    notes: "Spark451 (Jenzabar) higher-education marketing email; outbound authorised via include:spf.sparkmail.org. Observed on 1 organisation."
+
+  - id: spf-answernet
+    vendor: "AnswerNet"
+    category: "Communications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "answernet.com"
+    confidence: medium
+    notes: "AnswerNet contact-centre and messaging; outbound authorised via include:answernet.com / include:spf<N>.answernet.com. Observed on 1 organisation."
+
+  - id: spf-regroup
+    vendor: "Regroup Mass Notification"
+    category: "Communications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "regroupcloud.com"
+    confidence: medium
+    notes: "Regroup mass-notification and emergency alerting; outbound authorised via include:_spf.regroupcloud.com (the vendor also publishes _spf.regroup.com). Observed on 2 organisations."
+
+  - id: spf-paymentus
+    vendor: "Paymentus"
+    category: "Payments"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "paymentus.com"
+    confidence: medium
+    notes: "Paymentus electronic bill presentment and payment; outbound authorised via include:_x<N>spf.paymentus.com. Observed on 1 organisation."
+
+  - id: spf-clinch
+    vendor: "Clinch"
+    category: "Human Resources"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "clinchtalent.com"
+    confidence: medium
+    notes: "Clinch (PageUp) recruitment-marketing platform; outbound authorised via include:mail.clinchtalent.com. Observed on 1 organisation."
+
+  - id: spf-campaigner
+    vendor: "Campaigner"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "emailcampaigns.net"
+    confidence: medium
+    notes: "Campaigner email-marketing platform; outbound authorised via include:_spf.emailcampaigns.net / include:_nb<N>.emailcampaigns.net. Observed on 1 organisation."
+
+  - id: spf-medallia-federal
+    vendor: "Medallia"
+    category: "Customer Experience"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "medalliafederal.com"
+    confidence: medium
+    notes: "Medallia experience management, US federal (FedRAMP) region; outbound authorised via include:spf.medalliafederal.com. Complements the medallia.com entry. Observed on 1 organisation."
+
+  - id: spf-growthzone
+    vendor: "GrowthZone"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "growthzoneapp.com"
+    confidence: medium
+    notes: "GrowthZone association-management email; outbound authorised via include:clientemailspf.growthzoneapp.com. Pairs with the memberzone.org entry. Observed on 1 organisation."
+
+  - id: spf-inceptia
+    vendor: "Inceptia"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "verifymyfafsa.com"
+    confidence: medium
+    notes: "Inceptia Verification Gateway (FAFSA / financial-aid verification); outbound authorised via include:verifymyfafsa.com. Observed on 2 organisations."
+
+  - id: spf-nextgen-web
+    vendor: "Next Gen Web Solutions (Nelnet)"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "ngwebsolutions.net"
+    confidence: medium
+    notes: "Next Gen Web Solutions (Nelnet) forms, scholarship and work-study administration; outbound authorised via include:ngwebsolutions.net. Observed on 1 organisation."
+
+  - id: spf-mbs
+    vendor: "MBS"
+    category: "eCommerce"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "mbsbooks.com"
+    confidence: medium
+    notes: "MBS (Barnes & Noble Education) college-store communications; outbound authorised via include:mbssmtp.mbsbooks.com. Pairs with the mbsinsite.com entry. Observed on 1 organisation."
+
+  - id: spf-crescendo
+    vendor: "Crescendo Interactive"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "giftlegacy.com"
+    confidence: medium
+    notes: "Crescendo Interactive planned-giving and donor marketing; outbound authorised via include:secure.giftlegacy.com. Observed on 1 organisation."
+
+  - id: spf-finalsite-connect
+    vendor: "Finalsite"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "finalsiteconnect.com"
+    confidence: medium
+    notes: "Finalsite school website and communications email; outbound authorised via include:spf.finalsiteconnect.com. Complements the finalsite.com entry. Observed on 1 organisation."
+
+  - id: spf-tylerhost
+    vendor: "Tyler Technologies"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "tylerhost.net"
+    confidence: medium
+    notes: "Tyler Technologies hosted government and education applications; outbound authorised via include:tylerhost.net. Complements the tylertech.com entry. Observed on 1 organisation."
+
+  - id: spf-socketlabs-emailod
+    vendor: "SocketLabs"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "email-od.com"
+    confidence: medium
+    notes: "SocketLabs email delivery; outbound authorised via include:email-od.com, a SocketLabs sending domain distinct from socketlabs.com. Complements the socketlabs.com entry. Observed on 2 organisations."
+
+  - id: spf-benchmark-email
+    vendor: "Benchmark Email"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "bmsend.com"
+    confidence: medium
+    notes: "Benchmark Email marketing campaigns; outbound authorised via include:bmsend.com. Observed on 1 organisation."
+
+  - id: spf-activetrail
+    vendor: "ActiveTrail"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "activetrail.com"
+    confidence: medium
+    notes: "ActiveTrail email-marketing and automation; outbound authorised via include:_spf.activetrail.com. Observed on 1 organisation."
+
+  - id: spf-agiletix
+    vendor: "AgileTix"
+    category: "Scheduling & Events"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "agiletix.com"
+    confidence: medium
+    notes: "AgileTix box-office and event ticketing; outbound authorised via include:_spf.agiletix.com. Observed on 1 organisation."
+
+  - id: spf-questionmark
+    vendor: "Questionmark"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "questionmark.com"
+    confidence: medium
+    notes: "Questionmark online assessment and exam platform; outbound authorised via a: of a host under ondemand.questionmark.com. Observed on 1 organisation."
+
+  - id: spf-pfsweb
+    vendor: "PFS"
+    category: "eCommerce"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "pfsweb.com"
+    confidence: medium
+    notes: "PFS (PFSweb) ecommerce order-fulfilment and customer-care; outbound authorised via include:pfsweb.com. Observed on 1 organisation."
+
+  - id: spf-greengeeks
+    vendor: "GreenGeeks"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "greengeeks.net"
+    confidence: medium
+    notes: "GreenGeeks shared web and email hosting; outbound authorised via include:spf.greengeeks.net. Observed on 1 organisation."
+
+  - id: spf-finalsite-blackboardconnect
+    vendor: "Finalsite"
+    category: "Communications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "blackboardconnect.com"
+    confidence: medium
+    notes: "Finalsite Mass Notifications (formerly Blackboard Connect); outbound authorised via include:spf.blackboardconnect.com. Complements the finalsite.com and finalsiteconnect.com entries. Observed on 1 organisation."
+
+  - id: spf-rdstation
+    vendor: "RD Station"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "rdstation.com.br"
+    confidence: medium
+    notes: "RD Station marketing-automation (Brazil); outbound authorised via include:_spf.rdstation.com.br. Observed on 1 organisation."
+
+  - id: spf-ethink
+    vendor: "eThink Education"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "ethinkeducation.com"
+    confidence: medium
+    notes: "eThink Education (Open LMS) managed Moodle/Totara; outbound authorised via an a:/host under ethinkeducation.com. Observed on 1 organisation."
+
+  - id: spf-collegenet-applyweb
+    vendor: "CollegeNET"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "applyweb.com"
+    confidence: medium
+    notes: "CollegeNET ApplyWeb online admissions and applications; outbound authorised via include:applyweb.com, which is delegated to CollegeNET's own nameservers. Complements the collegenet.com entry. Observed on 1 organisation."
+
+  - id: spf-blackbaud-akaraisin
+    vendor: "Blackbaud"
+    category: "Fundraising"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "akaraisin.com"
+    confidence: medium
+    notes: "Blackbaud akaRaisin peer-to-peer fundraising and events; outbound authorised via include:akaraisin.com. Complements the blackbaud.net, convio.net and academicworks.com entries. Observed on 1 organisation."
+
+  - id: spf-mailchimpapp
+    vendor: "Mailchimp"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "mailchimpapp.net"
+    confidence: medium
+    notes: "Mailchimp campaign/transactional sending; outbound authorised via include:mailchimpapp.net, a Mailchimp sending domain distinct from mandrillapp.com. Observed on 1 organisation."
+
+  - id: spf-sendgrid-com
+    vendor: "SendGrid"
+    category: "Email"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sendgrid.com"
+    confidence: medium
+    notes: "Twilio SendGrid email delivery; outbound authorised via include:sendgrid.com, distinct from the sendgrid.net include. Observed on 1 organisation."
+
+  - id: spf-jaggaer
+    vendor: "Jaggaer"
+    category: "Finance & Procurement"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sciquest.com"
+    confidence: medium
+    notes: "Jaggaer (formerly SciQuest) e-procurement; outbound authorised via a: of mail.sciquest.com. Observed on 1 organisation."
+
+  - id: spf-vade
+    vendor: "Vade"
+    category: "Email Security"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "vadesecure.com"
+    confidence: medium
+    notes: "Vade (Vade Secure) cloud email security and filtering; outbound authorised via include:spf.cloud.vadesecure.com. Observed on 1 organisation."
+
+  - id: spf-explorance
+    vendor: "Explorance"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "explorance.com"
+    confidence: medium
+    notes: "Explorance Blue course and experience surveys; outbound authorised via include:spf1.explorance.com. Observed on 1 organisation."
+
+  - id: spf-cornerstone
+    vendor: "Cornerstone OnDemand"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "csod.com"
+    confidence: medium
+    notes: "Cornerstone OnDemand talent and learning platform; outbound authorised via include of ues<n>.mx.csod.com. Observed on 1 organisation."
+
+  - id: spf-paciolan-evenue
+    vendor: "Paciolan"
+    category: "Scheduling & Events"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "evenue.net"
+    confidence: medium
+    notes: "Paciolan eVenue ticketing; outbound authorised via include:relay01.evenue.net. Observed on 1 organisation."
+
+  - id: spf-samanage
+    vendor: "SolarWinds Service Desk"
+    category: "Service Desk"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "samanage.com"
+    confidence: medium
+    notes: "SolarWinds Service Desk (formerly Samanage) IT service management; outbound authorised via include:_spf.samanage.com. Observed on 2 organisations."
+
+  - id: spf-acadis
+    vendor: "Acadis"
+    category: "HR & Learning"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "acadisonline.com"
+    confidence: medium
+    notes: "Acadis (Vector Solutions/Envisage) public-safety training and compliance records platform; outbound authorised via include:acadisonline.com. Observed on 1 organisation."
+
+  - id: spf-populi
+    vendor: "Populi"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "populi.co"
+    confidence: medium
+    notes: "Populi college student-information system; outbound authorised via include:email.populi.co. Observed on 1 organisation."
+
+  - id: spf-campminder
+    vendor: "CampMinder"
+    category: "Business Applications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "campminder.com"
+    confidence: medium
+    notes: "CampMinder camp-management platform; outbound authorised via include:spf.campminder.com. Observed on 1 organisation."
+
+  - id: spf-onsolve
+    vendor: "OnSolve"
+    category: "Communications"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "onsolve.net"
+    confidence: medium
+    notes: "OnSolve critical-event management and mass notification; outbound authorised via include:ses.onsolve.net. Observed on 1 organisation."
+
+  - id: spf-neonone
+    vendor: "Neon One"
+    category: "Fundraising"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "neonemails.com"
+    confidence: medium
+    notes: "Neon One (NeonCRM) nonprofit CRM email; outbound authorised via include:_spf.neonemails.com. Observed on 1 organisation."
+
+  - id: spf-wpvip
+    vendor: "WordPress VIP"
+    category: "Hosting & CMS"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "wpvip.com"
+    confidence: medium
+    notes: "WordPress VIP (Automattic) enterprise WordPress hosting; outbound authorised via include:_spf.wpvip.com, whose zone is delegated to Automattic nameservers. Observed on 1 organisation."
+
+  - id: spf-mojohelpdesk
+    vendor: "Mojo Helpdesk (Metadot)"
+    category: "Service Desk"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "mojohelpdesk.com"
+    confidence: medium
+    notes: "Mojo Helpdesk (Metadot) cloud ticketing; outbound authorised via mail hosts under mojohelpdesk.com. Observed on 1 organisation."
+
+  - id: spf-a2zinc
+    vendor: "Personify (A2Z Events)"
+    category: "Scheduling & Events"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "a2zinc.net"
+    confidence: medium
+    notes: "Personify A2Z Events trade-show and exhibitor management; outbound authorised via include:spf-b.a2zinc.net. Observed on 1 organisation."
+
+  - id: spf-bluehost
+    vendor: "Bluehost"
+    category: "Infrastructure"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "bluehost.com"
+    confidence: medium
+    notes: "Bluehost (Newfold Digital) shared hosting; outbound authorised via include:bluehost.com / include:spf2.bluehost.com. Observed on 1 organisation."
+
+  - id: spf-mailchimp-mcdlv
+    vendor: "Mailchimp"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "mcdlv.net"
+    confidence: medium
+    notes: "Mailchimp delivery infrastructure; outbound authorised via include hosts under mcdlv.net, complementing the mcsv.net, mailchimpapp.net and mandrillapp.com entries. Observed on 1 organisation."
+
+  - id: spf-starfish
+    vendor: "Starfish"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "sfsolutionsmail.com"
+    confidence: medium
+    notes: "Starfish student-success and advising platform; outbound authorised via include:sfsolutionsmail.com. Observed on 3 organisations."
+
+  - id: spf-smartevals
+    vendor: "SmartEvals"
+    category: "Education"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "smartevals.com"
+    confidence: medium
+    notes: "SmartEvals (GAP Technologies) course-evaluation platform; outbound authorised via include:_spf.smartevals.com. Observed on 1 organisation."
+
+  - id: spf-antevenio
+    vendor: "Antevenio"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "antevenio.com"
+    confidence: medium
+    notes: "Antevenio digital-marketing and email delivery (PowerMTA); outbound authorised via include:_pmta2.antevenio.com. Observed on 1 organisation."
+
+  - id: spf-showare
+    vendor: "accesso ShoWare"
+    category: "Scheduling & Events"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "showare.com"
+    confidence: medium
+    notes: "accesso ShoWare box-office and event ticketing; outbound mail authorised via hosts under showare.com (e.g. swmail.showare.com). Observed on 1 organisation."
+
+  - id: spf-icontact-pro
+    vendor: "iContact"
+    category: "Marketing"
+    type: spf_include
+    query: "{domain}"
+    match:
+      contains: "icprobounce.com"
+    confidence: medium
+    notes: "iContact Pro email marketing; outbound authorised via include:icprobounce.com, complementing the icpbounce.com entry. Observed on 1 organisation."

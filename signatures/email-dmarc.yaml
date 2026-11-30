@@ -490,3 +490,102 @@ signatures:
       contains: "dmarcian-eu.com"
     confidence: medium
     notes: "dmarcian DMARC reporting, EU region; aggregate reports sent to destinations under ag.dmarcian-eu.com (complements the dmarcian.com / dmarcian-ap entries). Observed on 1 organisation."
+
+  - id: dmarc-agari-eu
+    vendor: "Agari"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "agari-eu.com"
+    confidence: medium
+    notes: "Agari (Fortra) DMARC reporting, EU region; aggregate / forensic reports sent to destinations under rua.agari-eu.com / ruf.agari-eu.com (complements the agari.com entry). Observed on 1 organisation."
+
+  - id: dmarc-dmarcguard
+    vendor: "DMARCGuard"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "dmarcguard.io"
+    confidence: medium
+    notes: "DMARCGuard managed DMARC reporting; aggregate reports sent to destinations under reports.dmarcguard.io. Observed on 1 organisation."
+
+  - id: dmarc-checkpoint
+    vendor: "Check Point"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "cp-dmarc.com"
+    confidence: medium
+    notes: "Check Point Harmony Email & Collaboration DMARC reporting; aggregate reports sent to destinations under <region>.cp-dmarc.com. Observed on 1 organisation."
+
+  - id: dmarc-inboxwizards
+    vendor: "InboxWizards"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "inboxwizards.com"
+    confidence: medium
+    notes: "InboxWizards (Inboxplacement) managed deliverability and DMARC; aggregate reports sent to destinations under dmarc.inboxwizards.com. Observed on 1 organisation."
+
+  - id: dmarc-cisa
+    vendor: "CISA"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "cyber.dhs.gov"
+    confidence: medium
+    notes: "US CISA federal DMARC aggregation (BOD 18-01 cyber-hygiene programme); aggregate reports sent to destinations under dmarc.cyber.dhs.gov. Observed on 5 organisations."
+
+  - id: dmarc-dod
+    vendor: "U.S. Department of Defense"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "mail.mil"
+    confidence: medium
+    notes: "U.S. Department of Defense (DISA) DMARC reporting; aggregate and forensic reports sent to destinations under mail.mil. Observed on 2 organisations."
+
+  - id: dmarc-valimail-gov
+    vendor: "Valimail"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "valigov.email"
+    confidence: medium
+    notes: "Valimail DMARC reporting, US government region; aggregate reports sent to destinations under valigov.email (complements the vali.email entry). Observed on 2 organisations."
+
+  - id: dmarc-waybetter
+    vendor: "Waybetter Marketing"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "waybettermarketing.com"
+    confidence: medium
+    notes: "Waybetter Marketing higher-education enrollment-marketing agency; DMARC aggregate reports sent to destinations under waybettermarketing.com. Observed on 1 organisation."
+
+  - id: dmarc-turbosmtp
+    vendor: "TurboSMTP"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "turbo-smtp.com"
+    confidence: medium
+    notes: "TurboSMTP email delivery and DMARC reporting; aggregate/forensic reports sent to destinations under turbo-smtp.com. Complements the turbo-smtp.com SPF entry. Observed on 1 organisation."
+
+  - id: dmarc-dmarceye
+    vendor: "DMARCeye"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "dmarceye.com"
+    confidence: medium
+    notes: "DMARCeye DMARC monitoring and enforcement; aggregate reports sent to destinations under rua.dmarceye.com. Observed on 1 organisation."
+
+  - id: dmarc-tangent-director
+    vendor: "Tangent"
+    type: dmarc_rua
+    query: "{domain}"
+    match:
+      contains: "director.tangent.com"
+    confidence: medium
+    notes: "Tangent DMARC Director monitoring service; aggregate and forensic reports sent to rua. and ruf. subdomains under director.tangent.com, so one relationship otherwise reports as two unattributed senders. Observed on 1 organisation."
